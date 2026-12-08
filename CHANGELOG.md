@@ -6,17 +6,6 @@ The format is inspired by [Keep a Changelog](https://keepachangelog.com/) and fo
 
 ---
 
-## [Unreleased]
-
-### Added
-
-- Worked example in `examples/tallyroute/`: a fictional SaaS founder asks to
-  "double organic traffic"; Agent-A runs ICP Research and SEO Strategist,
-  Legal Review catches an unsupported "#1" claim, and CMO rules the request
-  the wrong problem. Linked from a new "See It Work" section in the README.
-
----
-
 ## [1.1.0] - 2026-12-08
 
 ### Added
@@ -30,6 +19,10 @@ The format is inspired by [Keep a Changelog](https://keepachangelog.com/) and fo
   the handoff rules, so a skill called on its own still follows governance.
 - `scripts/validate_repo.py` and a `Validate` CI workflow that also runs
   `claude plugin validate`.
+- Worked example in `examples/tallyroute/`: a fictional SaaS founder asks to
+  "double organic traffic"; Agent-A runs ICP Research and SEO Strategist,
+  Legal Review catches an unsupported "#1" claim, and CMO rules the request
+  the wrong problem. Linked from a new "See It Work" section in the README.
 
 ### Changed
 
