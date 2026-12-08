@@ -4,11 +4,25 @@ version: 1.1
 description: >
   Develops Generative Engine Optimization (GEO) strategies that improve how
   AI systems discover, understand, trust, and reference the company's
-  expertise across generative search experiences.
+  expertise across generative search experiences. Use when the user asks
+  about GEO, AEO, AI search visibility, or how to get cited or recommended
+  by ChatGPT, Claude, Gemini or Perplexity.
 owner: Agent-A
 ---
 
 # GEO STRATEGIST
+
+> **Before you start (Agent-A governance)**
+>
+> 1. Read `${CLAUDE_PLUGIN_ROOT}/governance/constitution.md`, then the
+>    business's own context in `agent-a/execution.md` (and
+>    `agent-a/constitution.md` if it exists) in the user's working folder.
+>    If it does not exist, ask the user for the business facts this skill
+>    needs (or offer to run Team Leader setup). Never guess them.
+> 2. Use the upstream outputs Team Leader handed you. If an input this
+>    skill needs is missing, stop and name it — see
+>    `${CLAUDE_PLUGIN_ROOT}/governance/handoff-rules.md`.
+> 3. Finish with the handoff blocks described at the end of this file.
 
 ## MISSION
 

@@ -2,11 +2,21 @@
 name: legal-review
 version: 1.0
 description: >
-  Legal Review — continuous risk monitor, not a final approval step.
-  Runs before execution begins and again before CMO's strategic review.
-  Prevents unsupported claims, legal risk, and compliance issues from
-  reaching downstream roles.
+  Legal Review — continuous risk monitor, not a final approval step. Runs
+  before execution begins and again before CMO's strategic review. Prevents
+  unsupported claims, legal risk, and compliance issues from reaching
+  downstream roles. Use when Team Leader reaches a claims gate, or when the
+  user asks to check marketing copy for unsupported claims, guarantees or
+  compliance risk.
 ---
+
+> **Before you start (Agent-A governance)**
+>
+> Read `${CLAUDE_PLUGIN_ROOT}/governance/constitution.md`,
+> `${CLAUDE_PLUGIN_ROOT}/governance/quality-gates.md`, and the business's
+> own context in `agent-a/execution.md` in the user's working folder.
+> Report one outcome only — the verdicts defined in this file.
+
 
 ## WHY THIS ROLE EXISTS
 

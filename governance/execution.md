@@ -131,6 +131,10 @@ Nobody should wonder why the system behaves differently than yesterday.
 
 # OPERATING STATE
 
+Each business keeps its Execution file in its own working folder at
+`agent-a/execution.md`, created from `templates/execution.md` during Team
+Leader setup. This file defines the rules; that file holds the facts.
+
 Execution should always contain the current business state, including:
 
 - Current positioning
@@ -202,6 +206,6 @@ stop and ask before updating.
 
 ---
 
-*Execution Playbook v2.0*
+*Execution Playbook v1.0*
 
 *Shared operational context for every Skill and Orchestrator.*

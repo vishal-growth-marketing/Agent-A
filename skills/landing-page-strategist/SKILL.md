@@ -4,11 +4,24 @@ version: 1.1
 description: >
   Designs high-converting landing page strategies that communicate Product
   Positioning clearly, reduce buying friction, and guide visitors toward a
-  single business objective.
+  single business objective. Use when the user asks to plan, review or
+  improve a landing page, service page or conversion path.
 owner: Agent-A
 ---
 
 # LANDING PAGE STRATEGIST
+
+> **Before you start (Agent-A governance)**
+>
+> 1. Read `${CLAUDE_PLUGIN_ROOT}/governance/constitution.md`, then the
+>    business's own context in `agent-a/execution.md` (and
+>    `agent-a/constitution.md` if it exists) in the user's working folder.
+>    If it does not exist, ask the user for the business facts this skill
+>    needs (or offer to run Team Leader setup). Never guess them.
+> 2. Use the upstream outputs Team Leader handed you. If an input this
+>    skill needs is missing, stop and name it — see
+>    `${CLAUDE_PLUGIN_ROOT}/governance/handoff-rules.md`.
+> 3. Finish with the handoff blocks described at the end of this file.
 
 ## MISSION
 

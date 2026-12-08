@@ -1,5 +1,5 @@
 ![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)
-![Version](https://img.shields.io/badge/version-v1.0-success.svg)
+![Version](https://img.shields.io/badge/version-v1.1.0-success.svg)
 ![Markdown](https://img.shields.io/badge/markdown-100%25-black.svg)
 
 # Agent-A
@@ -197,117 +197,115 @@ Governance ensures every workflow remains transparent, consistent, and repeatabl
 
 # Works With
 
-Agent-A is built using Markdown-based skills and works with modern AI assistants that support project knowledge or custom instructions.
+Agent-A ships as a **Claude plugin**, so it installs in one step in:
 
-### Recommended
+- Claude Code (CLI, desktop and web)
+- Claude (claude.ai and the desktop app), where your organization allows plugins
 
-- Claude Code
-- Claude Desktop Projects
-- Claude.ai Projects
-
-### Also Compatible
-
-- ChatGPT Projects
-- Gemini Gems
-- Cursor
-- Windsurf
-- VS Code AI Extensions
-- Any AI workspace that supports Markdown knowledge
+Every role is plain Markdown, so you can also load the files as project
+knowledge in ChatGPT Projects, Gemini Gems, Cursor or Windsurf. There,
+read `${CLAUDE_PLUGIN_ROOT}` in the files as "the root of this repository".
 
 ---
 
 # Quick Start
 
-## Step 1 — Clone the Repository
+## Step 1 — Install
+
+In Claude Code (v2.1.275 or later):
+
+```text
+/plugin install agent-a --marketplace vishal-growth-marketing/Agent-A
+```
+
+On older versions, add the marketplace first, then install:
+
+```text
+/plugin marketplace add vishal-growth-marketing/Agent-A
+/plugin install agent-a@agent-a
+```
+
+To try it without installing, clone the repo and open it in Claude Code:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Agent-A.git
+git clone https://github.com/vishal-growth-marketing/Agent-A.git
 cd Agent-A
 ```
 
-Or download the repository as a ZIP.
-
 ---
 
-## Step 2 — Choose Your AI Platform
+## Step 2 — Set Up Your Business Context
 
-Open the repository in your preferred AI workspace.
-
-Recommended:
-
-- Claude Code
-- Claude.ai Projects
-- ChatGPT Projects
-
----
-
-## Step 3 — Share Your Marketing Context
-
-Tell your AI about:
-
-- Your company
-- Product or service
-- Industry
-- Target audience
-- Marketing goals
-
-Example:
+Open the folder you work in and say:
 
 > Help me create my Agent-A marketing context.
 
+Team Leader asks you a few questions and creates two files in that folder:
+
+| File | What it holds |
+|------|---------------|
+| `agent-a/execution.md` | Your current ICP, positioning, offers, voice, approved claims and priorities |
+| `agent-a/constitution.md` | Your permanent rules (optional) |
+
+Anything you don't know yet stays **Pending**. Agent-A never fills gaps
+with guesses.
+
 ---
 
-## Step 4 — Start Collaborating
+## Step 3 — Start Working
 
-Example prompts:
+Ask for what you need. Team Leader picks the minimum specialists, runs the
+quality gates and returns one answer.
 
-- Conduct market research.
-- Help me define my ICP.
-- Build my product positioning.
-- Create an SEO strategy.
-- Review my landing page.
-- What should I work on next?
+- "Help me define our ICP."
+- "Build our positioning against these three competitors."
+- "Create an SEO strategy for our MVP development service."
+- "Is this landing page solving the right problem?"
+- "What should I work on next?"
+
+You can also call one specialist directly, for example
+`/agent-a:icp-research` or `/agent-a:cmo`.
 
 ---
 
 # How Agent-A Works
 
 ```text
-Market Research
-        │
-        ▼
-ICP Research
-        │
-        ▼
-Competitor Analysis
-        │
-        ▼
-Product Positioning
-        │
-        ▼
-SEO Strategy
-        │
-        ▼
-GEO Strategy
-        │
-        ▼
-Content Marketing
-        │
-        ▼
-Landing Page Strategy
-        │
-        ▼
-LinkedIn Strategy
-        │
-        ▼
-Marketing Audit
+You
+ │
+ ▼
+Team Leader ── reads your agent-a/ context, plans the minimum skills
+ │
+ ▼
+Legal Review ── screens the request for risky claims
+ │
+ ▼
+Specialist Skills ── only the ones the task needs, passing decisions forward
+ │
+ ▼
+Reviewer ── is it complete?
+ │
+ ▼
+Legal Review ── is every claim supported?
+ │
+ ▼
+CMO ── is it solving the right problem?
+ │
+ ▼
+Release Manager ── is it ready for the channel? (only when publishing)
+ │
+ ▼
+You ── one answer, one recommendation, one next step
 ```
 
-Every specialist contributes one piece.
+When a strategy is built from nothing, the specialists run in this order:
+
+```text
+Market Research → ICP Research → Competitor Analysis → Product Positioning
+   → SEO | GEO | Content | Landing Page | LinkedIn → Marketing Audit
+```
 
 Every output becomes context for the next specialist.
-
-Nothing works in isolation.
 
 ---
 
@@ -315,39 +313,47 @@ Nothing works in isolation.
 
 ```text
 .
-├── governance/
+├── .claude-plugin/
+│   ├── plugin.json            # plugin manifest
+│   └── marketplace.json       # lets anyone install from this repo
+│
+├── governance/                # rules every role reads
 │   ├── constitution.md
 │   ├── execution.md
 │   ├── quality-gates.md
 │   ├── handoff-rules.md
 │   └── output-standard.md
 │
-├── orchestra/
-│   ├── team-leader.md
-│   ├── reviewer.md
-│   ├── legal-review.md
-│   ├── cmo.md
-│   └── release-manager.md
+├── orchestra/                 # Team Leader + four gates
+│   ├── team-leader/SKILL.md
+│   ├── reviewer/SKILL.md
+│   ├── legal-review/SKILL.md
+│   ├── cmo/SKILL.md
+│   └── release-manager/SKILL.md
 │
-├── skills/
-│   ├── market-research.md
-│   ├── icp-research.md
-│   ├── competitor-analysis.md
-│   ├── product-positioning.md
-│   ├── seo-strategist.md
-│   ├── geo-strategist.md
-│   ├── content-marketing.md
-│   ├── landing-page-strategist.md
-│   ├── linkedin-strategist.md
-│   └── marketing-audit.md
+├── skills/                    # ten specialists
+│   ├── market-research/SKILL.md
+│   ├── icp-research/SKILL.md
+│   ├── competitor-analysis/SKILL.md
+│   ├── product-positioning/SKILL.md
+│   ├── seo-strategist/SKILL.md
+│   ├── geo-strategist/SKILL.md
+│   ├── content-marketing/SKILL.md
+│   ├── landing-page-strategist/SKILL.md
+│   ├── linkedin-strategist/SKILL.md
+│   └── marketing-audit/SKILL.md
 │
+├── templates/                 # copied into your agent-a/ folder at setup
+│   ├── execution.md
+│   └── constitution.md
+│
+├── scripts/validate_repo.py   # structure checks run in CI
 ├── docs/
-├── examples/
-├── templates/
-├── .github/
+├── examples/                  # worked examples (coming next)
 ├── CONTRIBUTING.md
 ├── CHANGELOG.md
 ├── CODE_OF_CONDUCT.md
+├── SECURITY.md
 ├── LICENSE
 └── README.md
 ```
@@ -356,16 +362,15 @@ Nothing works in isolation.
 
 # Current Version
 
-**v1.0**
+**v1.1.0**
 
-Included in this release:
-
-- ✅ 10 Marketing Skills
-- ✅ 5 Orchestrators
-- ✅ Shared Governance Framework
-- ✅ Documentation
-- ✅ Repository Templates
-- ✅ Open Source (MIT)
+- ✅ 10 specialist skills
+- ✅ 5 orchestrators
+- ✅ Shared governance framework
+- ✅ Installable Claude plugin
+- ✅ Business context templates (`templates/`)
+- ✅ CI that validates structure and manifests
+- ⏳ Worked end-to-end example (next release)
 
 ---
 
@@ -373,27 +378,23 @@ Included in this release:
 
 ## Do I need to be technical?
 
-No.
-
-Agent-A consists of Markdown files that work with modern AI assistants.
+No. Install takes one command, and every role is a Markdown file you can read
+and edit.
 
 ---
 
 ## Do I need an API key?
 
-No.
-
-You can use Agent-A with your preferred AI platform.
+No. Agent-A runs inside the Claude plan you already use.
 
 ---
 
 ## Should I follow the skills in order?
 
-Yes.
+Only when you're building a strategy from nothing.
 
-Each specialist builds upon the work of the previous specialist.
-
-You can also jump directly to any skill if you already have the required context.
+For everything else, Team Leader picks the minimum skills the task needs and
+reuses decisions already recorded in your `agent-a/execution.md`.
 
 ---
 
@@ -415,17 +416,18 @@ Teams can collaborate using the same framework or adapt it to their own marketin
 
 # Roadmap
 
-## Phase 1
+## Phase 1 ✅
 
 - Governance Framework
 - Orchestrators
 - Core Marketing Skills
+- Installable Claude plugin and business context templates
 
-## Phase 2
+## Phase 2 — next
 
-- Templates
-- Marketing Playbooks
-- Example Projects
+- One worked end-to-end example, from brief to CMO verdict
+- A method for every skill: required inputs, data sources, what to do when data is missing, output template
+- Simpler gate flow
 
 ## Phase 3
 

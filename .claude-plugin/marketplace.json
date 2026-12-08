@@ -1,0 +1,16 @@
+{
+  "name": "agent-a",
+  "description": "Agent-A: a human-governed AI marketing operating system for B2B teams.",
+  "owner": {
+    "name": "Vishal Solanki",
+    "url": "https://github.com/vishal-growth-marketing"
+  },
+  "plugins": [
+    {
+      "name": "agent-a",
+      "source": "./",
+      "description": "10 specialist marketing skills, 5 orchestrators and shared governance.",
+      "category": "marketing"
+    }
+  ]
+}

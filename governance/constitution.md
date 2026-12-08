@@ -35,9 +35,13 @@ YOU
     ↓
 Team Leader
     ↓
+Legal Review (request screen)
+    ↓
 Specialist Skills
     ↓
 Reviewer
+    ↓
+Legal Review (claims check)
     ↓
 CMO
     ↓
@@ -125,6 +129,10 @@ Unauthorized execution is not.
 # RULES 5–20 — YOUR COMPANY'S IDENTITY
 
 These rules are intentionally reserved.
+
+Each business writes its own Rules 5–20 in `agent-a/constitution.md` in its
+working folder, starting from `templates/constitution.md`. They carry the
+same authority as Rules 1–4.
 
 They define the parts of your business that must never change.
 

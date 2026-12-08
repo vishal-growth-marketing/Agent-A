@@ -4,11 +4,25 @@ version: 1.1
 description: >
   Defines how the business should be understood, differentiated, and
   remembered by the market by translating research into a clear strategic
-  position.
+  position. Use when the user asks for positioning, messaging, a value
+  proposition, category choice, or how the business should be described and
+  differentiated.
 owner: Agent-A
 ---
 
 # PRODUCT POSITIONING
+
+> **Before you start (Agent-A governance)**
+>
+> 1. Read `${CLAUDE_PLUGIN_ROOT}/governance/constitution.md`, then the
+>    business's own context in `agent-a/execution.md` (and
+>    `agent-a/constitution.md` if it exists) in the user's working folder.
+>    If it does not exist, ask the user for the business facts this skill
+>    needs (or offer to run Team Leader setup). Never guess them.
+> 2. Use the upstream outputs Team Leader handed you. If an input this
+>    skill needs is missing, stop and name it — see
+>    `${CLAUDE_PLUGIN_ROOT}/governance/handoff-rules.md`.
+> 3. Finish with the handoff blocks described at the end of this file.
 
 ## MISSION
 

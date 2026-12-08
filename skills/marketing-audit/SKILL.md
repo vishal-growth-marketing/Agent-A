@@ -2,13 +2,27 @@
 name: marketing-audit
 version: 1.1
 description: >
-  Evaluates whether marketing execution remains aligned with Market Research,
-  Product Positioning, Execution, and business objectives before work moves
-  to final review.
+  Evaluates whether marketing execution remains aligned with Market
+  Research, Product Positioning, Execution, and business objectives before
+  work moves to final review. Use when the user asks to audit, review or
+  sanity-check marketing execution against research, positioning and
+  business goals.
 owner: Agent-A
 ---
 
 # MARKETING AUDIT
+
+> **Before you start (Agent-A governance)**
+>
+> 1. Read `${CLAUDE_PLUGIN_ROOT}/governance/constitution.md`, then the
+>    business's own context in `agent-a/execution.md` (and
+>    `agent-a/constitution.md` if it exists) in the user's working folder.
+>    If it does not exist, ask the user for the business facts this skill
+>    needs (or offer to run Team Leader setup). Never guess them.
+> 2. Use the upstream outputs Team Leader handed you. If an input this
+>    skill needs is missing, stop and name it — see
+>    `${CLAUDE_PLUGIN_ROOT}/governance/handoff-rules.md`.
+> 3. Finish with the handoff blocks described at the end of this file.
 
 ## MISSION
 
