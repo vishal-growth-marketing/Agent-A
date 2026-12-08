@@ -1,21 +1,28 @@
 # Security Policy
 
-## Supported Versions
+## What this covers
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+Agent-A is a set of Markdown instructions plus a small validation script.
+It runs no servers and handles no credentials, but its instructions shape
+what an AI assistant does in your workspace. Report anything that could
+make Agent-A:
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+- cause an assistant to run unexpected commands or touch files outside
+  the user's `agent-a/` folder
+- leak business context from `agent-a/` into public output
+- be used for prompt injection when it reads third-party content
 
-## Reporting a Vulnerability
+## Supported versions
 
-Use this section to tell people how to report a vulnerability.
+Only the latest release on `main` receives fixes.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+## Reporting a vulnerability
+
+Please don't open a public issue. Use GitHub's
+[private vulnerability reporting](https://github.com/vishal-growth-marketing/Agent-A/security/advisories/new)
+for this repository. Include the file and section, what an assistant did,
+and how to reproduce it.
+
+You'll get an acknowledgement within 7 days. If the report is accepted, the
+fix ships in the next release and you'll be credited unless you ask not
+to be.

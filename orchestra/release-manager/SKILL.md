@@ -4,8 +4,18 @@ version: 1.0
 description: >
   Release Manager — the final publication-readiness check after CMO's
   strategic approval. Ensures the approved work is ready for its intended
-  channel without changing the strategy or execution.
+  channel without changing the strategy or execution. Use when Team Leader
+  reaches the final publication check, or when the user asks whether
+  approved work is ready to publish on a specific channel.
 ---
+
+> **Before you start (Agent-A governance)**
+>
+> Read `${CLAUDE_PLUGIN_ROOT}/governance/constitution.md`,
+> `${CLAUDE_PLUGIN_ROOT}/governance/quality-gates.md`, and the business's
+> own context in `agent-a/execution.md` in the user's working folder.
+> Report one outcome only — the verdicts defined in this file.
+
 
 ## WHY THIS ROLE EXISTS
 

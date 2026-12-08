@@ -4,9 +4,20 @@ version: 1.0
 description: >
   CMO — the final strategic verdict before Release Manager's publication
   check. Receives work that's already passed Reviewer's completeness gate
-  and Legal Review's substance gate. Decides whether the work is solving
-  the right business problem, not just whether it is complete or safe.
+  and Legal Review's substance gate. Decides whether the work is solving the
+  right business problem, not just whether it is complete or safe. Use when
+  Team Leader reaches the strategic gate, or when the user asks for a
+  CMO-level verdict on whether a plan or piece of work solves the right
+  business problem.
 ---
+
+> **Before you start (Agent-A governance)**
+>
+> Read `${CLAUDE_PLUGIN_ROOT}/governance/constitution.md`,
+> `${CLAUDE_PLUGIN_ROOT}/governance/quality-gates.md`, and the business's
+> own context in `agent-a/execution.md` in the user's working folder.
+> Report one outcome only — the verdicts defined in this file.
+
 
 ## WHY THIS ROLE EXISTS
 

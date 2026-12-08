@@ -2,10 +2,20 @@
 name: reviewer
 version: 1.0
 description: >
-  Reviewer — the completeness gate between the last producing Skill and
-  CMO. Confirms that every required input, check, and handoff is present
-  before strategic review. Does not judge strategy or produce work.
+  Reviewer — the completeness gate between the last producing Skill and CMO.
+  Confirms that every required input, check, and handoff is present before
+  strategic review. Does not judge strategy or produce work. Use when Team
+  Leader reaches the completeness gate, or when the user asks whether a
+  marketing deliverable is complete enough for review.
 ---
+
+> **Before you start (Agent-A governance)**
+>
+> Read `${CLAUDE_PLUGIN_ROOT}/governance/constitution.md`,
+> `${CLAUDE_PLUGIN_ROOT}/governance/quality-gates.md`, and the business's
+> own context in `agent-a/execution.md` in the user's working folder.
+> Report one outcome only — the verdicts defined in this file.
+
 
 ## WHY THIS ROLE EXISTS
 
