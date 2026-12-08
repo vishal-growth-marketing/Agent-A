@@ -20,6 +20,7 @@ Instead of relying on one massive prompt, Agent-A breaks marketing into speciali
 
 ## Table of Contents
 
+- [See It Work](#see-it-work)
 - [Why Agent-A Exists](#why-agent-a-exists)
 - [Who Is Agent-A For?](#who-is-agent-a-for)
 - [Core Principles](#core-principles)
@@ -39,6 +40,16 @@ Instead of relying on one massive prompt, Agent-A breaks marketing into speciali
 - [About](#about)
 - [License](#license)
 - [Community](#community)
+---
+
+# See It Work
+
+A founder asks Agent-A to **"double organic traffic"**. Agent-A checks the
+business's own data first, finds the traffic mostly brings customers who
+churn in four months, and comes back with a different goal.
+
+→ [Worked example: Tallyroute](examples/tallyroute/) (fictional company, two-minute read)
+
 ---
 
 # Why Agent-A Exists
@@ -349,7 +360,7 @@ Every output becomes context for the next specialist.
 │
 ├── scripts/validate_repo.py   # structure checks run in CI
 ├── docs/
-├── examples/                  # worked examples (coming next)
+├── examples/tallyroute/       # worked example, brief to CMO verdict
 ├── CONTRIBUTING.md
 ├── CHANGELOG.md
 ├── CODE_OF_CONDUCT.md
@@ -370,7 +381,7 @@ Every output becomes context for the next specialist.
 - ✅ Installable Claude plugin
 - ✅ Business context templates (`templates/`)
 - ✅ CI that validates structure and manifests
-- ⏳ Worked end-to-end example (next release)
+- ✅ Worked end-to-end example ([Tallyroute](examples/tallyroute/))
 
 ---
 
@@ -425,7 +436,6 @@ Teams can collaborate using the same framework or adapt it to their own marketin
 
 ## Phase 2 — next
 
-- One worked end-to-end example, from brief to CMO verdict
 - A method for every skill: required inputs, data sources, what to do when data is missing, output template
 - Simpler gate flow
 
