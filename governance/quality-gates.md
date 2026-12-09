@@ -1,6 +1,6 @@
 # QUALITY GATES
 
-### Version: 1.1
+### Version: 1.2
 ### Owner: Team Leader
 ### Status: LIVE — Every deliverable must pass these gates before moving forward.
 
@@ -180,6 +180,8 @@ Verifies:
 - Positioning consistency
 - Market alignment
 - Recommendation quality
+- The pipeline test: a plausible path from this work to qualified pipeline
+  or revenue
 
 For a small, single-Skill task, the verdict can be one paragraph.
 
@@ -224,6 +226,6 @@ the gate has not passed.
 
 ---
 
-*Quality Gates v1.1*
+*Quality Gates v1.2*
 
 *Quality is verified, not assumed.*

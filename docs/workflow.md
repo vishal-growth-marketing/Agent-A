@@ -67,6 +67,18 @@ LinkedIn Strategist
         │
    Self Validation
         ▼
+Demand Generation
+        │
+   Self Validation
+        ▼
+Sales Enablement
+        │
+   Self Validation
+        ▼
+Pipeline Measurement
+        │
+   Self Validation
+        ▼
 Marketing Audit
         │
         ▼

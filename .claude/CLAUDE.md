@@ -18,7 +18,7 @@ how). Never commit a real company's `agent-a/` folder to this repo.
 .claude-plugin/   plugin.json + marketplace.json (install manifests)
 governance/       framework rules every role reads (constitution, gates, handoffs, method, output)
 orchestra/<role>/SKILL.md   Team Leader + the four gates
-skills/<skill>/SKILL.md     the ten specialist skills
+skills/<skill>/SKILL.md     the thirteen specialist skills
 templates/        files copied into a user's agent-a/ folder during setup
 docs/             explanation for humans
 scripts/          repository checks run in CI

@@ -109,7 +109,11 @@ Competitor Analysis
         ↓
 Product Positioning
         ↓
-SEO / GEO / Content / Landing Page / LinkedIn
+SEO / GEO / Content / Landing Page / LinkedIn / Demand Generation
+        ↓
+Sales Enablement
+        ↓
+Pipeline Measurement
         ↓
 Marketing Audit
 ```

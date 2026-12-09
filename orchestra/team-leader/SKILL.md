@@ -64,6 +64,9 @@ two. The full pipeline is for building a strategy from nothing.
 | `content-marketing` | Content strategy and priorities |
 | `landing-page-strategist` | Landing and service page conversion |
 | `linkedin-strategist` | LinkedIn authority and distribution |
+| `demand-generation` | Qualified demand: inbound, outbound, ABM, paid |
+| `sales-enablement` | Marketing-to-sales handoff, talk tracks, objections |
+| `pipeline-measurement` | What drives pipeline and revenue; what to stop |
 | `marketing-audit` | Checks execution against strategy |
 
 Full pipeline order, when the task needs it:
@@ -71,7 +74,8 @@ Full pipeline order, when the task needs it:
 ```
 market-research → icp-research → competitor-analysis → product-positioning
    → { seo-strategist | geo-strategist | content-marketing
-       | landing-page-strategist | linkedin-strategist } → marketing-audit
+       | landing-page-strategist | linkedin-strategist | demand-generation }
+   → sales-enablement → pipeline-measurement → marketing-audit
 ```
 
 If an upstream decision already exists in `agent-a/execution.md`, reuse it

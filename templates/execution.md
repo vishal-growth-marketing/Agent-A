@@ -80,6 +80,23 @@ Only claims listed here may appear in public work. Each needs a source.
 
 ---
 
+## 11. Pipeline
+
+Pipeline Measurement fills and maintains this section.
+
+| Stage | Definition | Owner |
+|-------|------------|-------|
+| Lead | Pending | |
+| Qualified | Pending (fit + intent + timing, agreed with sales) | |
+| Opportunity | Pending | |
+| Won | Pending | |
+
+- Average sales cycle: Pending
+- Where qualified pipeline comes from today (by source): Pending
+- Plays running, with success signals and stop rules: Pending
+
+---
+
 ## Change log
 
 | Date | What changed | Why | Approved by |

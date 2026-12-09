@@ -1,12 +1,12 @@
 ---
 name: product-positioning
-version: 1.2
+version: 1.3
 description: >
   Defines how the business should be understood, differentiated, and
   remembered by the market by translating research into a clear strategic
   position. Use when the user asks for positioning, messaging, a value
-  proposition, category choice, or how the business should be described and
-  differentiated.
+  proposition, category choice, offer messaging (product marketing), or how
+  the business should be described and differentiated.
 owner: Agent-A
 ---
 
@@ -206,6 +206,10 @@ labels, source order, confidence and missing data.
 7. Write the messaging principles and the approved terms.
 8. Test it: could the main competitor say the same sentence? If yes,
    rewrite it (Rule 2).
+9. Write the offer messaging (product marketing): for each offer, who it's
+   for, the problem, the outcome, the proof, how the price or model is
+   framed, and the call to action. Demand Generation and Sales Enablement
+   use this directly.
 
 ## If data is missing
 
@@ -259,10 +263,14 @@ Use this template.
 - Approved terminology: … · Terms to avoid: …
 - Messaging priorities: …
 
+### Offer Messaging
+| Offer | Who it's for | Problem | Outcome | Proof | Price / model framing | Call to action |
+|-------|--------------|---------|---------|-------|-----------------------|----------------|
+
 ### Confidence: High / Medium / Low
 Why: … · What would raise it: …
 
-### FOR [SEO STRATEGIST / GEO STRATEGIST / CONTENT MARKETING]
+### FOR [SEO STRATEGIST / GEO STRATEGIST / CONTENT MARKETING / DEMAND GENERATION / SALES ENABLEMENT]
 - Message to carry: … · Proof to use: … · Terms: …
 ```
 
@@ -292,11 +300,13 @@ Deliver:
 - Product Positioning Strategy
 - Positioning Statement
 - Messaging Principles
+- Offer Messaging
 
 Recommend the next appropriate skill:
 
 - SEO Strategist
 - GEO Strategist
 - Content Marketing
+- Demand Generation
 
 Do not continue execution beyond your responsibility.
