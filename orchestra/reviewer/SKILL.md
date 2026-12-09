@@ -1,6 +1,6 @@
 ---
 name: reviewer
-version: 1.0
+version: 1.1
 description: >
   Reviewer — the completeness gate between the last producing Skill and CMO.
   Confirms that every required input, check, and handoff is present before
@@ -41,9 +41,18 @@ Before any work reaches CMO, verify:
 - Execution followed
 - Required upstream inputs present
 - Required Skills completed
+- Each Skill followed its METHOD: findings labelled Verified, Inferred or
+  Pending, missing inputs named (`method-standard.md`)
 - Handoff complete
 - Self-check completed
 - Output ready for strategic review
+
+Then decide where the work goes next:
+
+- If it contains anything a buyer, client or the public could read, send it
+  to **Legal Review**.
+- Otherwise, send it straight to **CMO**, and note that Legal Review was
+  not triggered.
 
 See `quality-gates.md` Gate 2 for the complete checklist.
 

@@ -1,7 +1,9 @@
 # 03 — SEO Strategist (first draft, as submitted to the gates)
 
-**Inputs used:** ICP handoff (02), Execution §3 (organic data), §7 (approved
-claims), §9 (constraints).
+**Inputs used:** ICP handoff (02), Execution §1 (self-serve trial), §3
+(organic data), §7 (approved claims), §9 (constraints).
+**Conversion:** a trial signup (Execution §1). **Qualified:** a trial from a
+10–40 technician shop (ICP handoff).
 **Not available:** keyword volumes, rankings, Search Console data. Every
 priority below is set by fit with the ICP, not by search volume. Volumes are
 **Pending** until someone runs a keyword tool.

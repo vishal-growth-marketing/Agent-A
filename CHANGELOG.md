@@ -6,6 +6,45 @@ The format is inspired by [Keep a Changelog](https://keepachangelog.com/) and fo
 
 ---
 
+## [1.2.0] - 2026-12-09
+
+### Added
+
+- `governance/method-standard.md`: shared rules for every Skill's method.
+  Evidence labels (Verified / Inferred / Pending), source order, Stop vs
+  Proceed inputs, confidence levels, showing the arithmetic, and no
+  fabricated evidence.
+- A **METHOD** section in all ten Skills: inputs (each marked Stop or
+  Proceed), where the data comes from, steps, what to do when data is
+  missing, and when the work is done.
+- An output template in every Skill's **OUTPUT** section. All original
+  output items are kept.
+- Glossary entries for Method and Evidence Labels.
+- The validator checks that every Skill has a complete METHOD and an output
+  template with Confidence.
+
+### Changed
+
+- **Gates match the risk** (Quality Gates v1.1). Reviewer and CMO always
+  run. Legal Review runs only when the work contains claims a buyer or the
+  public could read, or when Team Leader's risk screen flags the request.
+  Release Manager runs only when publishing. Team Leader records which
+  gates are skipped and why.
+- Team Leader now does the request risk screen itself (Gate 1); Legal
+  Review checks the request only when that screen flags something.
+- Reviewer checks that each Skill followed its METHOD, then routes the work
+  to Legal Review or straight to CMO.
+- Constitution v1.1: the penalty system (suspend, reset) is replaced by an
+  accountability rule that can actually be applied. Violations are
+  recorded, stated, and the work is redone from that point; repeated
+  violations are escalated to the user.
+- The Tallyroute example now uses evidence labels and shows a skipped gate
+  (request check) next to a triggered one (claims check).
+- README, architecture, workflow and glossary docs describe the new gate flow.
+- Roadmap: Phase 2 complete.
+
+---
+
 ## [1.1.0] - 2026-12-08
 
 ### Added

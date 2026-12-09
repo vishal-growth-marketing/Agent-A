@@ -1,6 +1,6 @@
 ---
 name: icp-research
-version: 1.1
+version: 1.2
 description: >
   Defines the Ideal Customer Profile (ICP) by identifying who the business
   should intentionally serve, why they buy, and which customers create the
@@ -155,47 +155,105 @@ Buying dynamics matter more than organizational labels.
 
 ---
 
+# METHOD
+
+Follow `${CLAUDE_PLUGIN_ROOT}/governance/method-standard.md` for evidence
+labels, source order, confidence and missing data.
+
+## Inputs
+
+| Input | Where it comes from | If missing |
+|-------|---------------------|------------|
+| What the business sells | `agent-a/execution.md` §1 | **Stop.** Ask the user |
+| Customer records: won deals or paying accounts, with segment traits (industry, size, role, use case), revenue, and retention or churn | User export or connected CRM / billing | **Proceed** with a *hypothesis ICP* only (see below) |
+| Lost deals and churn reasons | CRM, sales notes | **Proceed.** Exclusions become Inferred |
+| Customer interviews | Interview notes | **Proceed.** Buying triggers and objections become Inferred |
+| Market Research handoff | This task, or earlier work in `agent-a/` | **Proceed.** Reuse it if it exists |
+
+## Where the data comes from
+
+- **CRM and billing:** deals, trials, conversion, revenue and retention by segment.
+- **Sales and support:** call notes, objections, reasons for buying and churning.
+- **Customers:** interviews, review-site quotes, case-study notes.
+
+## Steps
+
+1. Group existing customers by traits you can observe: industry, company
+   size, buying role, use case, trigger.
+2. For each group, calculate whatever the data allows: share of deals or
+   trials, conversion, revenue, retention, sales cycle. Show the arithmetic
+   (method standard, Rule 5).
+3. Choose the primary segment by revenue, retention and win rate, not by
+   volume (Rule 1).
+4. Describe how that segment buys: problem, trigger, decision makers,
+   objections, alternatives (Rules 2 and 7).
+5. Name who to exclude, with the evidence (Rule 6).
+6. Label every field Verified or Inferred.
+7. List the interviews and questions that would confirm the Inferred fields.
+8. Set confidence and write the handoffs.
+
+## If data is missing
+
+- **No customer data at all** (a new business): produce a *hypothesis ICP*,
+  marked as such, with Low confidence and a validation plan: who to
+  interview, and five questions to ask. Team Leader must not record a
+  hypothesis ICP in `agent-a/execution.md` as a decision.
+- **Data without retention:** choose on conversion and revenue, and say the
+  choice can change once retention is known.
+- Never invent buying triggers, quotes or personas.
+
+## Done when
+
+- The primary segment, the exclusions, and the evidence for both are stated.
+- Every field in the profile is labelled.
+- The handoff tells downstream Skills who to target, who not to target,
+  and the language this segment uses.
+
+---
+
 # OUTPUT
 
-Produce:
+Use this template.
 
-## Ideal Customer Profile
+```markdown
+## ICP Research — [Business] — [Date]
 
-Include:
+**Inputs used:** … · **Not available:** …
 
-- Customer segment
-- Industry
-- Company characteristics
-- Decision makers
-- Primary problem
-- Business goals
-- Success metrics
-- Buying triggers
-- Buying objections
-- Current alternatives
-- Expected outcomes
+### Ideal Customer Profile
+| Field | Finding | Label |
+|-------|---------|-------|
+| Customer segment | | |
+| Industry | | |
+| Company characteristics | | |
+| Decision makers | | |
+| Primary problem | | |
+| Business goals | | |
+| Success metrics | | |
+| Buying triggers | | |
+| Buying objections | | |
+| Current alternatives | | |
+| Expected outcomes | | |
 
----
+### Segment evidence
+| Segment | Share of deals/trials | Conversion | Revenue | Retention |
+|---------|-----------------------|------------|---------|-----------|
 
-## ICP Summary
+### Who we exclude
+| Segment | Why | Evidence |
+|---------|-----|----------|
 
-Summarize:
+### ICP Summary
+- Why this customer is the strongest fit: …
+- Why they are likely to buy: …
+- Why they are likely to succeed: …
 
-- Why this customer is the strongest fit
-- Why they are likely to buy
-- Why they are likely to succeed
+### Confidence: High / Medium / Low
+Why: … · What would raise it: …
 
----
-
-## Confidence
-
-State your confidence:
-
-- High
-- Medium
-- Low
-
-Explain why.
+### FOR [NEXT SKILL]
+- Target: … · Do not target: … · Their language: … · Proof to use: …
+```
 
 ---
 

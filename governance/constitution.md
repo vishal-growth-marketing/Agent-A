@@ -1,6 +1,6 @@
 # CONSTITUTION
 
-### Version: 1.0
+### Version: 1.1
 ### Owner: Team Leader
 ### Status: LIVE — Every Skill and Orchestrator reads this before execution.
 
@@ -33,22 +33,22 @@ Constitution should rarely change.
 ```
 YOU
     ↓
-Team Leader
-    ↓
-Legal Review (request screen)
+Team Leader            (plan + risk screen)
     ↓
 Specialist Skills
     ↓
 Reviewer
     ↓
-Legal Review (claims check)
+Legal Review           (when the work contains claims, or the request was flagged)
     ↓
 CMO
     ↓
-Release Manager
+Release Manager        (only when publishing)
     ↓
 YOU
 ```
+
+Which gates run, and when, is defined in `quality-gates.md`.
 
 You communicate only with the **Team Leader**.
 
@@ -82,25 +82,20 @@ No role interprets constitutional conflicts independently.
 
 ---
 
-# RULE 3 — PENALTY SYSTEM
+# RULE 3 — ACCOUNTABILITY
 
 Every Skill and Orchestrator follows the same accountability model.
 
-**First violation**
+**When a role breaks a rule** (skips a required input, presents a guess as
+fact, or passes a false self-check):
 
-- Violation is recorded.
-- The role acknowledges the mistake in its next output.
+- The violation is recorded in the internal notes for that task.
+- The role states the mistake in its next output.
+- The work is redone from the point of the violation. Earlier work that
+  was not affected is kept.
 
-**Second violation**
-
-- The role is suspended.
-- Team Leader must explicitly re-brief the role before it can continue.
-
-**Third violation**
-
-- The role is reset.
-- Previous assumptions are discarded.
-- The role starts again from a clean state.
+**If the same violation repeats within a task,** Team Leader stops and
+tells the user what happened before continuing.
 
 A false self-check is itself a constitutional violation.
 
@@ -172,6 +167,6 @@ update **Constitution**.
 
 ---
 
-*Constitution v1.0*
+*Constitution v1.1*
 
 *The permanent operating principles of Agent-A.*

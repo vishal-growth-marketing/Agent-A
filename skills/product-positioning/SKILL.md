@@ -1,6 +1,6 @@
 ---
 name: product-positioning
-version: 1.1
+version: 1.2
 description: >
   Defines how the business should be understood, differentiated, and
   remembered by the market by translating research into a clear strategic
@@ -170,54 +170,101 @@ it is incomplete.
 
 ---
 
+# METHOD
+
+Follow `${CLAUDE_PLUGIN_ROOT}/governance/method-standard.md` for evidence
+labels, source order, confidence and missing data.
+
+## Inputs
+
+| Input | Where it comes from | If missing |
+|-------|---------------------|------------|
+| ICP and its primary problem | ICP Research handoff or `agent-a/execution.md` §3 | **Stop** (Rule 1) |
+| The offer: what is sold, how, and at what price | Execution §1 and §5 | **Stop** |
+| The main alternative and the belief gap | Competitor Analysis handoff or Execution §4 | **Stop** if no alternative is known at all. Otherwise **Proceed** and label it Inferred |
+| Proof: approved claims, results, case studies | Execution §7 | **Proceed.** Claims without proof are marked *Proof needed* and can't be published |
+| Voice and terminology | Execution §6 | **Proceed** with plain language |
+
+## Where the data comes from
+
+- Upstream handoffs from ICP Research and Competitor Analysis.
+- How customers describe the problem, in their own words: interviews,
+  reviews, sales calls.
+- Why won deals chose the business.
+- The product or delivery team, for what the business can actually deliver.
+
+## Steps
+
+1. Write the ICP and its primary problem in one sentence.
+2. Name what the ICP would use if the business didn't exist.
+3. List what the business does differently from that alternative. Keep only
+   the differences the ICP cares about and that have proof.
+4. Choose the category, so buyers know what to compare it with.
+5. Write the positioning statement.
+6. Match a proof point to every claim, and mark each one Approved or
+   Proof needed.
+7. Write the messaging principles and the approved terms.
+8. Test it: could the main competitor say the same sentence? If yes,
+   rewrite it (Rule 2).
+
+## If data is missing
+
+- **No proof for a differentiator:** keep it as a hypothesis, mark it
+  *Proof needed*, and flag it for Legal Review. Never invent results,
+  case studies or customer names.
+- **No customer language:** use plain language and recommend three
+  customer interviews before the messaging is finalised.
+
+## Done when
+
+- The positioning names one ICP, one problem, one alternative and one
+  differentiator.
+- Every claim has a proof point or is marked *Proof needed*.
+- The step 8 test passes.
+
+---
+
 # OUTPUT
 
-Produce:
+Use this template.
 
-## Positioning Statement
+```markdown
+## Product Positioning — [Business] — [Date]
 
-Include:
+**Inputs used:** … · **Not available:** …
 
-- Target customer
-- Customer problem
-- Unique value
-- Key differentiator
-- Desired market perception
+### Positioning Statement
+- Target customer: …
+- Customer problem: …
+- Alternative they use today: …
+- Unique value: …
+- Key differentiator: …
+- Desired market perception: …
 
----
+> For [target customer] who [problem], [business] is the [category] that
+> [unique value]. Unlike [alternative], we [key differentiator].
 
-## Positioning Framework
+### Positioning Framework
+- Core positioning: …
+- Customer outcomes: …
+- Competitive differentiation: …
+- Strategic advantages: …
 
-Define:
+| Claim | Proof point | Status (Approved / Proof needed) |
+|-------|-------------|----------------------------------|
 
-- Core positioning
-- Supporting proof points
-- Customer outcomes
-- Competitive differentiation
-- Strategic advantages
+### Messaging Principles
+- Primary message: …
+- Supporting themes: …
+- Approved terminology: … · Terms to avoid: …
+- Messaging priorities: …
 
----
+### Confidence: High / Medium / Low
+Why: … · What would raise it: …
 
-## Messaging Principles
-
-Recommend:
-
-- Primary message
-- Supporting themes
-- Approved terminology
-- Messaging priorities
-
----
-
-## Confidence
-
-State your confidence:
-
-- High
-- Medium
-- Low
-
-Explain why.
+### FOR [SEO STRATEGIST / GEO STRATEGIST / CONTENT MARKETING]
+- Message to carry: … · Proof to use: … · Terms: …
+```
 
 ---
 

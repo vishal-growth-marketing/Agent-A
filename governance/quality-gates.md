@@ -1,6 +1,6 @@
 # QUALITY GATES
 
-### Version: 1.0
+### Version: 1.1
 ### Owner: Team Leader
 ### Status: LIVE — Every deliverable must pass these gates before moving forward.
 
@@ -92,15 +92,56 @@ Never bypass a gate simply to finish sooner.
 
 ---
 
-# QUALITY GATES
+## Rule 6 — Gates Match The Risk
+
+A gate runs when the risk it checks for exists.
+
+Reviewer and CMO always run. Legal Review and Release Manager run when
+their trigger applies (see WHICH GATES RUN).
+
+Skipping a gate is a decision, not an omission: Team Leader records which
+gates were skipped and why in the plan.
+
+---
+
+# WHICH GATES RUN
+
+| Gate | Role | Runs | Checks |
+|------|------|------|--------|
+| 1 | Team Leader | **Always** | The request is understood; the plan uses the minimum Skills; the request itself carries no legal risk (risk screen) |
+| 2 | Reviewer | **Always** | The deliverable is complete |
+| 3 | Legal Review | **When triggered** (below) | Every claim is supported; no legal or compliance risk |
+| 4 | CMO | **Always** | The work solves the right business problem |
+| 5 | Release Manager | **Only when publishing** | The work is ready for its channel |
+
+The default path is:
+
+```
+Team Leader → Skills → Reviewer → CMO → User
+```
+
+**Legal Review is triggered when** either is true:
+
+- The output contains anything a buyer, client or the public could read:
+  page copy, titles, ads, posts, emails, comparisons, statistics,
+  testimonials, case studies, guarantees.
+- Team Leader's risk screen flags the request itself (Gate 1).
+
+**Release Manager is triggered when** the work will be published or sent
+in this task.
+
+---
 
 ## Gate 1 — Team Leader
 
 Verifies:
 
 - Correct understanding of the request
-- Appropriate execution plan
+- Appropriate execution plan, using the minimum Skills
 - Correct Skills selected
+- Risk screen: does the request ask for guarantees, invented case studies,
+  unverified statistics, confidential information, or claims about
+  competitors? If yes, Legal Review checks the request before any Skill starts.
 
 ---
 
@@ -111,13 +152,16 @@ Verifies:
 - Constitution read
 - Execution read
 - Required upstream inputs present
+- Each Skill followed its METHOD: findings labelled, missing data named
+  (`method-standard.md`)
 - Handoff complete
 - Self-check completed
 - Deliverable is complete
+- Whether Legal Review is triggered
 
 ---
 
-## Gate 3 — Legal Review
+## Gate 3 — Legal Review (when triggered)
 
 Verifies:
 
@@ -137,9 +181,11 @@ Verifies:
 - Market alignment
 - Recommendation quality
 
+For a small, single-Skill task, the verdict can be one paragraph.
+
 ---
 
-## Gate 5 — Release Manager
+## Gate 5 — Release Manager (only when publishing)
 
 Verifies:
 
@@ -178,6 +224,6 @@ the gate has not passed.
 
 ---
 
-*Quality Gates v1.0*
+*Quality Gates v1.1*
 
 *Quality is verified, not assumed.*

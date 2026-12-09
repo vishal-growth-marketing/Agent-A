@@ -1,6 +1,6 @@
 ---
 name: marketing-audit
-version: 1.1
+version: 1.2
 description: >
   Evaluates whether marketing execution remains aligned with Market
   Research, Product Positioning, Execution, and business objectives before
@@ -151,50 +151,78 @@ Never report problems without guidance.
 
 ---
 
+# METHOD
+
+Follow `${CLAUDE_PLUGIN_ROOT}/governance/method-standard.md` for evidence
+labels, source order, confidence and missing data.
+
+## Inputs
+
+| Input | Where it comes from | If missing |
+|-------|---------------------|------------|
+| The strategy to audit against: ICP, positioning, terminology, approved claims, objectives | `agent-a/execution.md` and upstream outputs | **Stop.** An audit can't invent the strategy it checks against (Rule 1). Recommend the upstream Skills |
+| The assets to audit: URLs, files, campaigns | The user | **Stop.** Ask for the scope |
+| Performance data for those assets | Analytics, CRM, ad platforms | **Proceed.** Business impact becomes Inferred |
+
+## Where the data comes from
+
+- The assets themselves: pages, posts, ads, emails, decks.
+- `agent-a/execution.md` and upstream Skill outputs, as the reference.
+- Analytics and CRM, for what each asset actually produces.
+
+## Steps
+
+1. Write down the scope (which assets) and the reference (which strategy
+   decisions they're checked against).
+2. Check each asset for: audience, positioning, terminology, claims, call
+   to action, and the objective it serves.
+3. Record each finding with evidence: a quote, a URL, or a data point.
+4. Rate business impact and priority (High / Medium / Low), with one line
+   saying why (Rule 5).
+5. Name where execution has drifted from the strategy.
+6. Recommend a specific fix for each finding (Rule 6).
+
+## If data is missing
+
+- **No strategy recorded:** stop and recommend which upstream Skills to
+  run first.
+- **No performance data:** rate impact from strategic fit and label it Inferred.
+
+## Done when
+
+- Every asset in scope has been checked against every reference decision.
+- Every finding has evidence, impact, priority and a fix.
+
+---
+
 # OUTPUT
 
-Produce:
+Use this template.
 
-## Marketing Audit Report
+```markdown
+## Marketing Audit — [Business] — [Date]
 
-Include:
+**Scope:** … · **Reference:** … · **Not available:** …
 
 ### Executive Summary
-
-- Overall assessment
-- Strategic alignment
-- Major strengths
-- Major risks
+- Overall assessment: …
+- Strategic alignment: …
+- Major strengths: …
+- Major risks: …
 
 ### Audit Findings
-
-For each finding include:
-
-- Issue
-- Evidence
-- Business impact
-- Recommendation
-- Priority
+| # | Asset | Issue | Evidence | Business impact | Priority | Recommendation |
+|---|-------|-------|----------|-----------------|----------|----------------|
 
 ### Strategic Drift
+| Reference | Where execution drifted | Evidence |
+|-----------|-------------------------|----------|
+References: Market Research, ICP Research, Competitor Analysis, Product
+Positioning, Execution.
 
-Identify where execution no longer aligns with:
-
-- Market Research
-- ICP Research
-- Competitor Analysis
-- Product Positioning
-- Execution
-
-### Confidence
-
-State your confidence:
-
-- High
-- Medium
-- Low
-
-Explain why.
+### Confidence: High / Medium / Low
+Why: … · What would raise it: …
+```
 
 ---
 

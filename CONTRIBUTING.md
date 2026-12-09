@@ -98,6 +98,19 @@ Before proposing a new Skill, ask:
 
 Agent-A favors specialization over duplication.
 
+Every Skill lives in `skills/<name>/SKILL.md` and must include:
+
+- frontmatter with `name` (matching the folder) and a `description` that
+  says what it does and when to use it
+- a **METHOD** section: Inputs (each marked Stop or Proceed), Where the
+  data comes from, Steps, If data is missing, Done when, following
+  `governance/method-standard.md`
+- an **OUTPUT** section with a `markdown` template that includes Confidence
+- a **HANDOFF** section
+
+`python3 scripts/validate_repo.py` checks all of this, and CI runs it on
+every pull request.
+
 ---
 
 # Code of Conduct

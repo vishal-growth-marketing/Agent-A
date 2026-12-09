@@ -77,11 +77,11 @@ Marketing Audit
 
 Reviewer
         │
-Legal Review
+Legal Review        (when the work contains claims)
         │
 CMO
         │
-Release Manager
+Release Manager     (only when publishing)
         │
         ▼
  Final Human Approval
@@ -200,6 +200,9 @@ Unlike Skills, Governance does not create marketing deliverables.
 
 Its purpose is to validate, challenge, and approve the completed work.
 
+Reviewer and CMO always run. Legal Review and Release Manager run only
+when their trigger applies (`governance/quality-gates.md`).
+
 The governance sequence is:
 
 ## Reviewer
@@ -217,7 +220,9 @@ The Reviewer may request revisions before work proceeds.
 
 ## Legal Review
 
-Where applicable, Legal Review evaluates:
+Runs when the work contains anything a buyer, client or the public could
+read (copy, titles, ads, posts, comparisons, statistics, testimonials), or
+when Team Leader flags the request as risky. Legal Review evaluates:
 
 - Marketing claims
 - Compliance risks
@@ -243,7 +248,8 @@ The CMO determines whether the work supports business objectives.
 
 ## Release Manager
 
-The Release Manager confirms:
+Runs only when the work will be published or sent. The Release Manager
+confirms:
 
 - All required reviews are complete.
 - Deliverables are publication-ready.
