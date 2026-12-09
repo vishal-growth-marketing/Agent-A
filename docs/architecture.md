@@ -75,7 +75,10 @@ Current Skills include:
 7. Content Marketing
 8. Landing Page Strategist
 9. LinkedIn Strategist
-10. Marketing Audit
+10. Demand Generation
+11. Sales Enablement
+12. Pipeline Measurement
+13. Marketing Audit
 
 Skills do not coordinate execution or approve work. They contribute specialized expertise within their defined scope.
 
@@ -150,6 +153,15 @@ Landing Page Strategy
         │
         ▼
 LinkedIn Strategy
+        │
+        ▼
+Demand Generation
+        │
+        ▼
+Sales Enablement
+        │
+        ▼
+Pipeline Measurement
         │
         ▼
 Marketing Audit

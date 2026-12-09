@@ -34,6 +34,11 @@ Re-check: **CLEARED.**
 
 ## CMO — strategic verdict (Gate 4)
 
+**Pipeline test:** "Double organic traffic" has no clear path to qualified
+pipeline. About 85% of the extra trials would come from shops that rarely
+pay or stay *(Inferred from the Execution §3 CRM table)*. That fails the
+test, so the work can't be APPROVED as requested.
+
 **Verdict: WRONG PROBLEM.**
 
 The work is good. The request is the problem.

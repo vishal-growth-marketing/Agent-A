@@ -60,6 +60,30 @@ A detailed description of the company's most valuable customer, including charac
 
 ---
 
+## Demand Generation
+
+Creating qualified demand, meaning real conversations with ICP buyers who could become pipeline, through inbound, outbound, ABM and paid motions. Agent-A's Demand Generation skill plans these as plays, each with a test, a success signal and a stop rule.
+
+---
+
+## Sales Enablement
+
+Everything that turns qualified demand into pipeline: a shared definition of qualified, routing and follow-up, the context sales receives, talk tracks, objection handling, battlecards and the feedback loop from sales to marketing.
+
+---
+
+## Qualified Pipeline
+
+Opportunities created from buyers who meet the agreed definition of qualified (fit, intent and timing). Agent-A treats qualified pipeline and revenue as the measures of whether marketing worked; traffic and lead volume are diagnostics. Measured by the Pipeline Measurement skill and recorded in `agent-a/execution.md` §11.
+
+---
+
+## Pipeline Test
+
+The question CMO answers before every verdict: how does this work create or move qualified pipeline or revenue? Work with no plausible path cannot be approved.
+
+---
+
 ## Method
 
 The section of every Skill that lists the inputs it needs, where its data comes from, the steps it follows, what it does when data is missing, and the template its output uses. Shared rules for all methods live in `governance/method-standard.md`.

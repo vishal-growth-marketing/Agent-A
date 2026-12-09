@@ -1,5 +1,5 @@
 ![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)
-![Version](https://img.shields.io/badge/version-v1.2.0-success.svg)
+![Version](https://img.shields.io/badge/version-v1.3.0-success.svg)
 ![Markdown](https://img.shields.io/badge/markdown-100%25-black.svg)
 
 # Agent-A
@@ -12,7 +12,7 @@ Agent-A is an open-source framework that transforms AI from a general-purpose as
 
 Instead of relying on one massive prompt, Agent-A breaks marketing into specialized roles, structured workflows, and human-governed decision-making to produce consistent, transparent, and repeatable marketing outcomes.
 
-**10 Specialist Skills • 5 Orchestrators • Shared Governance**
+**13 Specialist Skills • 5 Orchestrators • Shared Governance**
 
 ⭐ If Agent-A helps you, please consider giving the repository a star.
 
@@ -161,7 +161,7 @@ Agent-A is built on three layers.
 
 # Specialist Skills
 
-Work through them in order (recommended) or jump directly to the skill you need.
+Team Leader picks the ones a task needs, or you can call one directly (e.g. `/agent-a:demand-generation`).
 
 | # | Skill | Purpose |
 |---|-------|----------|
@@ -174,7 +174,10 @@ Work through them in order (recommended) or jump directly to the skill you need.
 | 7 | Content Marketing | Editorial and content strategy |
 | 8 | Landing Page Strategist | Conversion-focused landing pages |
 | 9 | LinkedIn Strategist | Organic distribution and thought leadership |
-| 10 | Marketing Audit | Review and optimize marketing execution |
+| 10 | Demand Generation | Qualified demand across inbound, outbound, ABM and paid |
+| 11 | Sales Enablement | Marketing-to-sales handoff, so demand becomes pipeline |
+| 12 | Pipeline Measurement | What drives qualified pipeline and revenue, and what to stop |
+| 13 | Marketing Audit | Review and optimize marketing execution |
 
 ---
 
@@ -311,7 +314,8 @@ When a strategy is built from nothing, the specialists run in this order:
 
 ```text
 Market Research → ICP Research → Competitor Analysis → Product Positioning
-   → SEO | GEO | Content | Landing Page | LinkedIn → Marketing Audit
+   → SEO | GEO | Content | Landing Page | LinkedIn | Demand Generation
+   → Sales Enablement → Pipeline Measurement → Marketing Audit
 ```
 
 Every output becomes context for the next specialist.
@@ -344,7 +348,7 @@ the work needs them, so a simple request doesn't go through five gates.
 │   ├── cmo/SKILL.md
 │   └── release-manager/SKILL.md
 │
-├── skills/                    # ten specialists
+├── skills/                    # thirteen specialists
 │   ├── market-research/SKILL.md
 │   ├── icp-research/SKILL.md
 │   ├── competitor-analysis/SKILL.md
@@ -354,6 +358,9 @@ the work needs them, so a simple request doesn't go through five gates.
 │   ├── content-marketing/SKILL.md
 │   ├── landing-page-strategist/SKILL.md
 │   ├── linkedin-strategist/SKILL.md
+│   ├── demand-generation/SKILL.md
+│   ├── sales-enablement/SKILL.md
+│   ├── pipeline-measurement/SKILL.md
 │   └── marketing-audit/SKILL.md
 │
 ├── templates/                 # copied into your agent-a/ folder at setup
@@ -375,9 +382,11 @@ the work needs them, so a simple request doesn't go through five gates.
 
 # Current Version
 
-**v1.2.0**
+**v1.3.0**
 
-- ✅ 10 specialist skills, each with a method: inputs, data sources, steps, what to do when data is missing, output template
+- ✅ 13 specialist skills, each with a method: inputs, data sources, steps, what to do when data is missing, output template
+- ✅ From marketing to pipeline: Demand Generation, Sales Enablement, Pipeline Measurement
+- ✅ CMO's pipeline test: no work is approved without a plausible path to qualified pipeline or revenue
 - ✅ 5 orchestrators
 - ✅ Shared governance framework
 - ✅ Installable Claude plugin
@@ -442,17 +451,17 @@ Teams can collaborate using the same framework or adapt it to their own marketin
 - A method for every skill: required inputs, data sources, what to do when data is missing, output template
 - Simpler gate flow
 
-## Phase 3 — next: from marketing to pipeline
+## Phase 3 ✅ From marketing to pipeline
 
-Today Agent-A stops at marketing assets. Phase 3 takes it to pipeline.
+Agent-A now runs from market research to qualified pipeline and revenue.
 
 - **Demand Generation**: turning the ICP and positioning into qualified demand across inbound, outbound and ABM
 - **Sales Enablement**: the marketing-to-sales handoff, so qualified demand becomes pipeline instead of leaking
-- **Pipeline measurement**: tracking every recommendation by its effect on qualified pipeline and revenue, not activity
+- **Pipeline Measurement**: tracking every recommendation by its effect on qualified pipeline and revenue, not activity
 
-Product Marketing is covered by extending Product Positioning, not by a new skill. Customer Success and PR & Communications are out of scope: Agent-A stays focused on B2B growth.
+Product Marketing is covered by extending Product Positioning with offer messaging, not by a new skill. Customer Success and PR & Communications are out of scope: Agent-A stays focused on B2B growth.
 
-## Phase 4 — proof
+## Phase 4 — next: proof
 
 Structure is checked in CI. Behaviour is not, yet.
 

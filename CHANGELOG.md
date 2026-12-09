@@ -6,15 +6,43 @@ The format is inspired by [Keep a Changelog](https://keepachangelog.com/) and fo
 
 ---
 
-## [Unreleased]
+## [1.3.0] - 2026-12-09
+
+Phase 3: from marketing to pipeline.
+
+### Added
+
+- **Demand Generation** skill: chooses inbound, outbound, ABM or paid per
+  segment, and designs plays with a trigger, a message, an owner, a test,
+  a success signal and a stop rule. Checks the plan against capacity.
+- **Sales Enablement** skill: maps the current handoff and its leaks, drafts
+  qualification criteria for sales sign-off, and sets routing and follow-up
+  rules, the context passed to sales, talk tracks, objection handling,
+  battlecards and the lead-quality feedback loop.
+- **Pipeline Measurement** skill: stage definitions, tracking gaps and
+  fixes, funnel by source and play (cohorts, not snapshots), an honest
+  attribution note, and a scale / keep testing / stop decision per play.
+- `templates/execution.md` §11 Pipeline: stage definitions, sales cycle,
+  where qualified pipeline comes from, plays running.
+- CMO's **pipeline test**: before any verdict, CMO names the path from the
+  work to qualified pipeline or revenue. Work with no plausible path can't
+  be APPROVED. Added to Quality Gates (v1.2) Gate 4.
+- Glossary: Demand Generation, Sales Enablement, Qualified Pipeline,
+  Pipeline Test.
 
 ### Changed
 
-- Roadmap: Phase 3 narrowed to Demand Generation, Sales Enablement and
-  pipeline measurement. Product Marketing folds into Product Positioning;
-  Customer Success and PR & Communications are out of scope.
-- Roadmap: added Phase 4 (proof): behaviour evals, real-world examples, and
-  a feedback-driven roadmap.
+- Product Positioning covers product marketing: new offer-messaging step
+  and output table (who it's for, problem, outcome, proof, price framing,
+  call to action).
+- Team Leader routing, the standard execution flow, README, architecture,
+  workflow and FAQ docs include the three new skills.
+- Tallyroute example: CMO's verdict now shows the pipeline test.
+- Roadmap: Phase 3 complete; Phase 4 (proof) is next. Phase 3 was narrowed
+  to Demand Generation, Sales Enablement and pipeline measurement. Product
+  Marketing folds into Product Positioning; Customer Success and PR &
+  Communications are out of scope.
+- Plugin description and keywords.
 
 ---
 

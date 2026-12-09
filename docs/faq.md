@@ -80,6 +80,9 @@ Examples include:
 - Content Marketing
 - Landing Page Strategy
 - LinkedIn Strategy
+- Demand Generation
+- Sales Enablement
+- Pipeline Measurement
 - Marketing Audit
 
 Each Skill has a clearly defined scope and responsibility.
