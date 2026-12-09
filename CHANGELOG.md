@@ -6,6 +6,17 @@ The format is inspired by [Keep a Changelog](https://keepachangelog.com/) and fo
 
 ---
 
+## [Unreleased]
+
+### Changed
+
+- README: new **Get Agent-A** section at the top, with install steps for the
+  Claude app (Customize → Plugins → Add marketplace), Claude Code, and other
+  AI tools (download ZIP and add as project knowledge), plus how to update.
+  Works With and Quick Start now point to it.
+
+---
+
 ## [1.3.0] - 2026-12-09
 
 Phase 3: from marketing to pipeline.
