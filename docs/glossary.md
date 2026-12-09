@@ -32,7 +32,7 @@ See Execution.
 
 ## Governance
 
-Shared operating standards that guide every Skill and Orchestrator. Governance includes Constitution, Execution, Quality Gates, Handoff Rules, and Output Standards. Governance ensures consistency across the entire workflow.
+Shared operating standards that guide every Skill and Orchestrator. Governance includes Constitution, Execution, Quality Gates, Handoff Rules, Method Standard, and Output Standards. Governance ensures consistency across the entire workflow.
 
 ---
 
@@ -57,6 +57,18 @@ An operating model where humans remain responsible for defining objectives, appr
 ## ICP (Ideal Customer Profile)
 
 A detailed description of the company's most valuable customer, including characteristics, needs, buying behavior, and strategic importance. Used to focus marketing efforts and measure product-market fit.
+
+---
+
+## Method
+
+The section of every Skill that lists the inputs it needs, where its data comes from, the steps it follows, what it does when data is missing, and the template its output uses. Shared rules for all methods live in `governance/method-standard.md`.
+
+---
+
+## Evidence Labels
+
+Every finding in a Skill's output is labelled **Verified** (source named), **Inferred** (reasoning shown) or **Pending** (unknown, with how to resolve it). Defined in `governance/method-standard.md`.
 
 ---
 
@@ -128,13 +140,13 @@ The unique value proposition and market position of a company or product. Positi
 
 ## Reviewer
 
-An Orchestrator role that validates the quality and completeness of work. The Reviewer ensures deliverables meet quality expectations and align with the approved brief before work proceeds to Legal Review.
+An Orchestrator role that validates the quality and completeness of work. The Reviewer ensures deliverables meet quality expectations and align with the approved brief before work proceeds to Legal Review (when the work contains claims) or straight to CMO.
 
 ---
 
 ## Legal Review
 
-An Orchestrator role that evaluates marketing work for compliance risks, legal exposure, regulatory considerations, and marketing claims. Legal Review reduces risk before publication.
+An Orchestrator role that evaluates marketing work for compliance risks, legal exposure, regulatory considerations, and marketing claims. Legal Review runs when the work contains claims a buyer or the public could read, or when Team Leader flags a risky request. It reduces risk before publication.
 
 ---
 
@@ -146,7 +158,7 @@ An Orchestrator role that provides strategic and business approval. The CMO eval
 
 ## Release Manager
 
-An Orchestrator role that confirms publication readiness. The Release Manager verifies that all required reviews are complete, deliverables are publication-ready, documentation is complete, and release standards have been met.
+An Orchestrator role that confirms publication readiness. The Release Manager verifies that all required reviews are complete, deliverables are publication-ready, documentation is complete, and release standards have been met. It runs only when the work will be published or sent.
 
 ---
 

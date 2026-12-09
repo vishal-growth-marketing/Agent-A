@@ -1,6 +1,6 @@
 ---
 name: team-leader
-version: 1.0
+version: 1.2
 description: >
   Team Leader — the governor of Agent-A and the only role the user
   communicates with directly. Interprets the request, governs execution,
@@ -79,15 +79,30 @@ and say so instead of re-running that skill.
 
 ### 3. Run the gates
 
+Default path:
+
 ```
-User → Team Leader → Legal Review (request screen) → Specialist Skills
-     → Reviewer → Legal Review (claims check) → CMO → Release Manager → User
+User → Team Leader → Specialist Skills → Reviewer → CMO → User
 ```
 
+Add a gate only when its trigger applies
+(`${CLAUDE_PLUGIN_ROOT}/governance/quality-gates.md`):
+
+| Gate | Add it when |
+|------|-------------|
+| Legal Review, request check | Your risk screen flags the request: guarantees, invented case studies, unverified statistics, confidential information, competitor claims |
+| Legal Review, claims check | The output contains anything a buyer, client or the public could read |
+| Release Manager | The work will be published or sent in this task |
+
+Record in the plan which gates will run and which are skipped, and why.
+
 Gate instructions live in `${CLAUDE_PLUGIN_ROOT}/orchestra/<gate>/SKILL.md`
-(`reviewer`, `legal-review`, `cmo`, `release-manager`). Apply
-`${CLAUDE_PLUGIN_ROOT}/governance/quality-gates.md` at each one: PASS,
-RETURN or BLOCK. Skip Release Manager when nothing is being published.
+(`reviewer`, `legal-review`, `cmo`, `release-manager`). Each gate gives one
+outcome: PASS, RETURN or BLOCK.
+
+Every Skill follows its METHOD and
+`${CLAUDE_PLUGIN_ROOT}/governance/method-standard.md`. If a Skill reports a
+**Stop** input as missing, get it from the user before re-running that Skill.
 
 Between skills, apply `${CLAUDE_PLUGIN_ROOT}/governance/handoff-rules.md`:
 pass decisions, not documents.

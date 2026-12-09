@@ -1,6 +1,6 @@
 ---
 name: geo-strategist
-version: 1.1
+version: 1.2
 description: >
   Develops Generative Engine Optimization (GEO) strategies that improve how
   AI systems discover, understand, trust, and reference the company's
@@ -140,45 +140,97 @@ Never create conflicting strategies.
 
 ---
 
+# METHOD
+
+Follow `${CLAUDE_PLUGIN_ROOT}/governance/method-standard.md` for evidence
+labels, source order, confidence and missing data.
+
+## Inputs
+
+| Input | Where it comes from | If missing |
+|-------|---------------------|------------|
+| Entity facts: company name, category, offers, markets, locations | `agent-a/execution.md` §1 and §5 | **Stop.** AI systems can't be made consistent about facts the business hasn't settled (Rule 4) |
+| Positioning and approved claims | Product Positioning handoff, Execution §4 and §7 | **Proceed.** Only approved claims may be recommended for publication |
+| Buyer questions to test | ICP and SEO handoffs, sales questions | **Proceed.** Draft them from the ICP's problems and label them Inferred |
+| Current AI visibility | AI visibility tool if connected, or manual checks | **Proceed.** Run the manual check in step 2 |
+
+## Where the data comes from
+
+- **An AI visibility tool**, if connected: mentions, position, share of
+  voice, cited sources.
+- **Manual checks** in the AI assistants the ICP uses (e.g. ChatGPT,
+  Claude, Gemini, Perplexity, Google AI Overviews). Record the date,
+  platform, question, whether the brand was named, its position, the
+  competitors named, and the sources cited.
+- **Entity sources:** the business's website, Google Business Profile,
+  LinkedIn, directories and review sites, Wikipedia or Wikidata if present,
+  and third-party articles that mention the business.
+
+## Steps
+
+1. Build a fixed set of buyer questions across intents (problem,
+   comparison, solution), taken from the ICP and SEO handoffs (Rule 5).
+   Start small; consistency over time matters more than size.
+2. Record how each AI platform answers each question.
+3. Audit entity consistency: are name, category, description, offers and
+   locations the same across every source?
+4. Find which sources the AI answers cite for these questions.
+5. Find the gaps: questions with no strong answer page from the business,
+   and claims that have no evidence anywhere.
+6. Recommend content and structure fixes (clear answers, FAQ sections,
+   structured data), entity fixes, and places to earn citations.
+7. Set the measure: re-run the same questions on a fixed schedule and
+   compare.
+
+## If data is missing
+
+- **No access to AI platforms in this session:** deliver the question set
+  and the audit checklist, and mark current visibility Pending.
+- **AI answers change between runs:** treat one run as a snapshot, not a
+  ranking. Never claim a position in AI answers from a single check.
+- **No evidence behind a claim:** don't recommend publishing it to "teach"
+  AI systems. Mark it *Proof needed* (Rule 3).
+
+## Done when
+
+- Every buyer question has a recorded answer per platform, or is marked Pending.
+- Every entity inconsistency is listed, with the source to fix.
+- Every recommendation traces to a gap found in steps 2–5.
+
+---
+
 # OUTPUT
 
-Produce:
+Use this template.
 
-## GEO Assessment
+```markdown
+## GEO Strategy — [Business] — [Date]
 
-Include:
+**Inputs used:** … · **Not available:** …
 
-- Current AI visibility
-- Entity consistency
-- Content opportunities
-- Knowledge gaps
-- Citation opportunities
-- Trust signals
+### GEO Assessment
+**Current AI visibility** (checked [date])
+| Question | Platform | Brand named? | Position | Competitors named | Sources cited |
+|----------|----------|--------------|----------|-------------------|---------------|
 
----
+- Entity consistency: … (source, what's inconsistent)
+- Content opportunities: …
+- Knowledge gaps: …
+- Citation opportunities: …
+- Trust signals: …
 
-## GEO Strategy
+### GEO Strategy (in priority order)
+| # | Recommendation | Type (content / entity / structured data / knowledge hub / citation) | Gap it closes |
+|---|----------------|----------------------------------------------------------------------|---------------|
+- AI search priorities: …
+- How progress is measured: same question set, re-run every …
 
-Recommend:
+### Confidence: High / Medium / Low
+Why: … · What would raise it: …
 
-- Content improvements
-- Entity optimization
-- Structured data opportunities
-- Knowledge hub opportunities
-- Citation-building initiatives
-- AI search priorities
-
----
-
-## Confidence
-
-State your confidence:
-
-- High
-- Medium
-- Low
-
-Explain why.
+### FOR [CONTENT MARKETING / SEO STRATEGIST]
+- Answers to write: … · Entity fixes: … · Claims needing proof: …
+```
 
 ---
 

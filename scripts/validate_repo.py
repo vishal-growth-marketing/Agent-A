@@ -78,6 +78,28 @@ for d in role_dirs:
     if len(desc) > 1024:
         err(f"{rel}: description is {len(desc)} characters (max 1024)")
 
+# 2b. Every specialist skill has a complete METHOD and an output template.
+METHOD_PARTS = ("# METHOD", "## Inputs", "## Where the data comes from",
+                "## Steps", "## If data is missing", "## Done when")
+for d in sorted(p for p in (ROOT / "skills").iterdir() if p.is_dir()):
+    skill = d / "SKILL.md"
+    if not skill.exists():
+        continue
+    text = skill.read_text()
+    rel = skill.relative_to(ROOT)
+    for part in METHOD_PARTS:
+        if not re.search(rf"^{re.escape(part)}\s*$", text, re.M):
+            err(f"{rel}: METHOD is missing '{part}'")
+    if "method-standard.md" not in text:
+        err(f"{rel}: METHOD must reference governance/method-standard.md")
+    out = re.search(r"^# OUTPUT( CONTRACT)?\s*$", text, re.M)
+    if not out:
+        err(f"{rel}: missing '# OUTPUT' section")
+    elif "```markdown" not in text[out.end():]:
+        err(f"{rel}: '# OUTPUT' needs a ```markdown output template")
+    elif "Confidence" not in text[out.end():]:
+        err(f"{rel}: output template must include Confidence")
+
 # 3. Every ${CLAUDE_PLUGIN_ROOT}/path referenced anywhere exists.
 ref = re.compile(r"\$\{CLAUDE_PLUGIN_ROOT\}/([A-Za-z0-9_./<>-]+)")
 for md in ROOT.rglob("*.md"):

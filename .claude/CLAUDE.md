@@ -16,7 +16,7 @@ how). Never commit a real company's `agent-a/` folder to this repo.
 
 ```
 .claude-plugin/   plugin.json + marketplace.json (install manifests)
-governance/       framework rules every role reads (constitution, gates, handoffs, output)
+governance/       framework rules every role reads (constitution, gates, handoffs, method, output)
 orchestra/<role>/SKILL.md   Team Leader + the four gates
 skills/<skill>/SKILL.md     the ten specialist skills
 templates/        files copied into a user's agent-a/ folder during setup
@@ -30,6 +30,11 @@ scripts/          repository checks run in CI
   the `name:` in its frontmatter.
 - Every `description:` says what the skill does **and** when to use it —
   that sentence decides when Claude loads the skill.
+- Every specialist skill has a METHOD (Inputs, Where the data comes from,
+  Steps, If data is missing, Done when) and an OUTPUT template, following
+  `governance/method-standard.md`. The validator enforces this.
+- Gates follow `governance/quality-gates.md`: Reviewer and CMO always run;
+  Legal Review and Release Manager only when triggered.
 - Reference shared files as `${CLAUDE_PLUGIN_ROOT}/<path>`, never with
   relative paths like `../governance/`.
 - Business-specific facts never go in this repo. They belong in the user's

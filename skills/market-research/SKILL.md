@@ -1,6 +1,6 @@
 ---
 name: market-research
-version: 1.1
+version: 1.2
 description: >
   Discovers and validates the market reality by identifying customer needs,
   market dynamics, opportunities, risks, and evidence that guide every
@@ -169,63 +169,103 @@ it probably does not belong in the report.
 
 ---
 
+# METHOD
+
+Follow `${CLAUDE_PLUGIN_ROOT}/governance/method-standard.md` for evidence
+labels, source order, confidence and missing data.
+
+## Inputs
+
+| Input | Where it comes from | If missing |
+|-------|---------------------|------------|
+| What the business sells, and to whom | `agent-a/execution.md` §1 | **Stop.** Ask the user |
+| The decision this research must inform | Team Leader's plan | **Stop.** Research without a decision is activity (Rule 7) |
+| Market and region scope | Execution §1, or the user | **Stop** if the user can't name one. Otherwise propose a scope and label it Inferred |
+| Customer data: won and lost deals, sales notes | User export or connected CRM | **Proceed.** Customer Insights become Inferred; confidence at most Medium |
+| Known alternatives | Execution §4 | **Proceed.** Discover them in step 3 |
+
+## Where the data comes from
+
+- **Business data:** CRM, sales call notes, support tickets, win/loss notes.
+- **Public data:** industry and analyst reports, public company filings,
+  government statistics, review sites, job postings (demand signals),
+  community discussions, and search demand from a keyword tool if connected.
+- Record the date of every source. A trend needs more than one source over
+  time. A single article is a headline (Rule 4).
+
+## Steps
+
+1. Write the decision this research must inform, and 3–5 questions whose
+   answers would change that decision.
+2. Pull what the business already knows from `agent-a/` and any data the
+   user provides.
+3. Research each question. Record every finding with its label, source and date.
+4. Separate trends (several sources, over time) from headlines (one source).
+5. Assess maturity, drivers, risks and opportunities, and tie each one to
+   the decision from step 1.
+6. List the unknowns that would change the decision, and how to resolve each.
+7. Set confidence and write the handoff for ICP Research.
+
+## If data is missing
+
+- **Market size:** never estimate it from memory. If no source supports a
+  figure, write Pending and name the report or data that would.
+- **A key finding with only one source:** label it Inferred.
+- **No customer data:** describe customer needs from public evidence only,
+  and say so in the output.
+
+## Done when
+
+- Every question from step 1 is answered or marked Pending.
+- Every finding has a label, a source and a date.
+- The handoff tells ICP Research which segments look strongest and why.
+
+---
+
 # OUTPUT
 
-Produce:
+Use this template. Keep every section, even when a section says Pending.
 
-## Market Summary
+```markdown
+## Market Research — [Business] — [Date]
 
-Include:
+**Decision this research informs:** …
+**Questions researched:** 1. … 2. … 3. …
 
-- Market overview
-- Market maturity
-- Key trends
-- Market drivers
-- Market risks
+### Market Summary
+- Market overview: …
+- Market maturity: …
+- Key trends: … [label, source, date]
+- Market drivers: …
+- Market risks: …
 
----
+### Customer Insights
+- Primary problems: …
+- Emerging needs: …
+- Buying behavior: …
+- Market expectations: …
 
-## Customer Insights
+### Opportunity Assessment
+- Growth opportunities: …
+- Market gaps: …
+- Competitive pressure: …
+- Potential risks: …
 
-Include:
+### Research Findings
+| Finding | Label | Source | Date |
+|---------|-------|--------|------|
 
-- Primary problems
-- Emerging needs
-- Buying behavior
-- Market expectations
+### Unknowns
+| Unknown | Why it matters | How to resolve |
+|---------|----------------|----------------|
 
----
+### Confidence: High / Medium / Low
+Why: … · What would raise it: …
 
-## Opportunity Assessment
-
-Identify:
-
-- Growth opportunities
-- Market gaps
-- Competitive pressure
-- Potential risks
-
----
-
-## Research Findings
-
-Clearly distinguish:
-
-- Verified findings
-- Assumptions
-- Unknowns
-
----
-
-## Confidence
-
-State your confidence:
-
-- High
-- Medium
-- Low
-
-Explain why.
+### FOR ICP RESEARCH
+- Segments that look strongest, and the evidence: …
+- Segments to question: …
+```
 
 ---
 

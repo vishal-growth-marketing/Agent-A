@@ -1,6 +1,6 @@
 ---
 name: content-marketing
-version: 1.1
+version: 1.2
 description: >
   Creates strategic content that educates buyers, reinforces Product
   Positioning, and supports measurable business objectives across the
@@ -141,45 +141,87 @@ Never invent facts to strengthen a message.
 
 ---
 
+# METHOD
+
+Follow `${CLAUDE_PLUGIN_ROOT}/governance/method-standard.md` for evidence
+labels, source order, confidence and missing data.
+
+## Inputs
+
+| Input | Where it comes from | If missing |
+|-------|---------------------|------------|
+| The brief: business objective, audience, funnel stage, customer problem, core message, distribution channel, call to action | Team Leader's plan, the user, SEO / GEO / LinkedIn handoffs | **Stop.** No brief, no draft (Rule 1) |
+| Positioning and terminology | Product Positioning handoff, `agent-a/execution.md` §4 and §6 | **Stop** for public-facing content. A draft without positioning drifts |
+| Approved claims and proof | Execution §7 | **Proceed.** Use [Proof needed: …] placeholders |
+| Original insight: an expert's input, data or customer story | Expert interview notes, the user | **Proceed**, but say the draft will be generic without it |
+| Search intent and target query, for search content | SEO handoff | **Proceed** without search targeting, and say so |
+
+## Where the data comes from
+
+- Positioning, voice and approved claims in `agent-a/`.
+- SEO, GEO and LinkedIn handoffs.
+- Expert interviews, customer stories, the questions sales hears most.
+
+## Steps
+
+1. Fill in every field of the brief. If one is empty, stop and ask.
+2. Decide distribution before drafting: where the piece will be seen, and
+   by whom (Rule 3).
+3. Gather the evidence: proof points, examples, expert input.
+4. Outline around the one objective (Rule 2).
+5. Draft in the business's voice, using approved terms only (Rule 4).
+6. Check the draft: every claim is in the approved list or marked for
+   Legal Review; there is one call to action; it teaches before it
+   promotes (Rule 5).
+
+## If data is missing
+
+- **No original insight:** deliver the draft and say it is generic. Give
+  three questions to ask an expert that would make it specific.
+- **No proof for a claim:** write [Proof needed: …]. Never invent quotes,
+  statistics, customer names or results.
+
+## Done when
+
+- The brief is complete.
+- The draft serves one objective and has one call to action.
+- Every claim is listed with its status.
+
+---
+
 # OUTPUT
 
-Produce:
+Use this template.
 
-## Content Brief
+```markdown
+## Content — [Title] — [Date]
 
-Include:
+### Content Brief
+| Field | Value |
+|-------|-------|
+| Business objective | |
+| Target audience | |
+| Funnel stage | |
+| Customer problem | |
+| Core message | |
+| Distribution channel | |
+| Primary call to action | |
+| Target query (if search content) | |
 
-- Business objective
-- Target audience
-- Funnel stage
-- Customer problem
-- Core message
-- Distribution channel
-- Primary call to action
+### Content Draft
+[The draft, formatted for the channel. Aligned with Product Positioning,
+Execution and the marketing strategy.]
 
----
+### Claims in this draft
+| Claim | Status (Approved / Proof needed / For Legal Review) |
+|-------|------------------------------------------------------|
 
-## Content Draft
+### Confidence: High / Medium / Low
+Why: … · What would raise it: …
 
-Deliver content appropriate for the selected channel.
-
-Ensure it aligns with:
-
-- Product Positioning
-- Execution
-- Marketing strategy
-
----
-
-## Confidence
-
-State your confidence:
-
-- High
-- Medium
-- Low
-
-Explain why.
+### FOR [LANDING PAGE STRATEGIST / LINKEDIN STRATEGIST]
+- Where this piece links to, or how it's distributed: …
+```
 
 ---
 

@@ -131,7 +131,7 @@ The following remain internal:
 - Review notes
 - Legal Review comments
 - CMO discussions
-- Penalty logs
+- Violation notes
 - Self-check results
 - Internal planning
 - Chain of execution

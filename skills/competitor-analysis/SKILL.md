@@ -1,6 +1,6 @@
 ---
 name: competitor-analysis
-version: 1.1
+version: 1.2
 description: >
   The competitive intelligence layer for Agent-A. Identifies who the company
   actually competes against, why buyers choose alternatives, and the belief
@@ -182,83 +182,101 @@ Product Positioning becomes opinion instead of evidence.
 
 ---
 
+# METHOD
+
+Follow `${CLAUDE_PLUGIN_ROOT}/governance/method-standard.md` for evidence
+labels, source order, confidence and missing data.
+
+## Inputs
+
+| Input | Where it comes from | If missing |
+|-------|---------------------|------------|
+| The ICP the analysis is for | ICP Research handoff or `agent-a/execution.md` §3 | **Stop.** Competition differs by segment |
+| Known competitors and alternatives | Execution §4, the user | **Proceed.** Discover them in step 1 |
+| Lost-deal reasons: who the business lost to, and why | CRM loss reasons, sales notes | **Proceed.** Confidence at most Medium. The analysis shows how competitors present themselves, not why the business loses (Rule 2) |
+| What buyers considered before choosing the business | Interviews, onboarding notes | **Proceed.** Buyer decisions become Inferred |
+
+## Where the data comes from
+
+- **Business data:** lost-deal notes, sales calls, interviews ("what else
+  did you consider?").
+- **Public data:** competitor sites and pricing pages (with the date you
+  checked them), review sites for why buyers chose them, "alternative to"
+  and comparison search results, job postings and funding news for
+  direction, community threads.
+- What a competitor says about itself shows how it positions itself, not
+  why buyers choose it. Prefer buyer evidence.
+
+## Steps
+
+1. List all three tiers: direct competitors, indirect alternatives, and the
+   status quo (Rule 1).
+2. For each, find why buyers choose it, from buyer evidence (Rule 3).
+3. Explain the three decisions: choosing a competitor, delaying, and doing
+   nothing.
+4. Separate feature advantages from structural ones (Rule 4).
+5. Write the belief gap: what buyers believe now, what they need to
+   believe, and the evidence that could move them (Rule 5).
+6. Label every finding, then run the QUALITY GATES checklist below.
+
+## If data is missing
+
+- **No loss data:** say so at the top of the output. Recommend adding a
+  loss-reason field to the CRM, or running three lost-deal calls.
+- **Pricing that isn't public:** Pending. Never estimate it.
+- **A competitor claim you can't verify:** quote it as their claim, not as fact.
+
+## Done when
+
+All QUALITY GATES below pass.
+
+---
+
 # OUTPUT CONTRACT
 
-## COMPETITIVE LANDSCAPE
+Use this template.
 
-### Direct Competitors
+```markdown
+## Competitor Analysis — [Business] — [ICP] — [Date]
 
-- Company
-- Why buyers choose them
-- Primary strength
+**Inputs used:** … · **Not available:** …
 
-### Indirect Competitors
+### Competitive Landscape
+**Direct competitors**
+| Company | Why buyers choose them | Primary strength | Label / source |
+|---------|------------------------|------------------|----------------|
 
-- Company or category
-- Problem they solve instead
-- Why buyers consider them
+**Indirect competitors**
+| Company or category | Problem they solve instead | Why buyers consider them | Label / source |
+|---------------------|----------------------------|--------------------------|----------------|
 
-### Status Quo
+**Status quo**
+- Current behaviour: …
+- Why customers stay: …
+- Cost of not changing: …
 
-- Current behaviour
-- Why customers stay
-- Cost of not changing
+### Buyer Decisions
+- Why buyers choose competitors: …
+- Why buyers delay: …
+- Why buyers choose nothing: …
 
----
+### Belief Gap
+- Current belief: …
+- Desired belief: …
+- Evidence supporting the change: …
 
-## BUYER DECISIONS
+### Structural Advantage
+- Feature advantages: …
+- Structural advantages: …
 
-Why buyers choose competitors
+### Confidence: High / Medium / Low
+Why: … · What would raise it: …
 
-...
-
-Why buyers delay
-
-...
-
-Why buyers choose nothing
-
-...
-
----
-
-## BELIEF GAP
-
-Current belief
-
-...
-
-Desired belief
-
-...
-
-Evidence supporting the change
-
-...
-
----
-
-## STRUCTURAL ADVANTAGE
-
-Feature advantages
-
-...
-
-Structural advantages
-
-...
-
----
-
-## CONFIDENCE
-
-High
-
-Medium
-
-Low
-
-Explain why.
+### FOR PRODUCT POSITIONING
+- The alternative to position against: …
+- The belief to change: …
+- Advantages competitors can't easily copy: …
+```
 
 ---
 

@@ -25,19 +25,18 @@ The result is a transparent, repeatable, and scalable marketing execution framew
                 Reviewer
          Quality & Completeness
                       │
-          ┌───────────┴───────────┐
-          ▼                       ▼
-    Legal Review           Governance
- Risk & Compliance      Shared Standards
-          │                       │
-          └───────────┬───────────┘
+                      ▼
+              Legal Review
+  Risk & Compliance (only when the work
+  contains claims buyers could read)
+                      │
                       ▼
                      CMO
          Business & Strategic Approval
                       │
                       ▼
               Release Manager
-            Publication Readiness
+   Publication Readiness (only when publishing)
                       │
                       ▼
              Final Deliverable
@@ -114,6 +113,7 @@ Governance includes:
 - Execution Rules
 - Quality Gates
 - Handoff Rules
+- Method Standard (evidence labels, sources, missing data)
 - Output Standards
 
 Governance does not execute work. It defines how work should be performed.
@@ -158,14 +158,19 @@ Marketing Audit
 Reviewer
         │
         ▼
-Legal Review
+Legal Review        (when the work contains claims)
         │
         ▼
 CMO
         │
         ▼
-Release Manager
+Release Manager     (only when publishing)
 ```
+
+This is the full sequence, used when a strategy is built from nothing.
+For most requests, Team Leader runs only the Skills the task needs, and
+Reviewer and CMO are the only gates that always run (see
+`governance/quality-gates.md`).
 
 This structured workflow enables specialists to build upon previous work instead of operating in isolation.
 

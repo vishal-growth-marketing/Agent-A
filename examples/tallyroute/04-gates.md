@@ -8,11 +8,13 @@
 | ICP handoff present before SEO started | Yes |
 | Missing data named, not guessed (volumes, interviews) | Yes |
 | Confidence stated by both skills | Yes, Medium |
+| Findings labelled Verified / Inferred / Pending (method standard) | Yes |
 | Deliverables match the plan | Yes |
+| Legal Review triggered? | Yes. The SEO output proposes page titles buyers will read |
 
 **PASS.**
 
-## Legal Review — claims check (Gate 3)
+## Legal Review — claims check (triggered: the SEO output proposes page titles)
 
 | Item | Finding |
 |---|---|

@@ -1,9 +1,9 @@
 ---
 name: release-manager
-version: 1.0
+version: 1.1
 description: >
   Release Manager — the final publication-readiness check after CMO's
-  strategic approval. Ensures the approved work is ready for its intended
+  strategic approval. Runs only when the work will be published or sent. Ensures the approved work is ready for its intended
   channel without changing the strategy or execution. Use when Team Leader
   reaches the final publication check, or when the user asks whether
   approved work is ready to publish on a specific channel.

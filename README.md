@@ -1,5 +1,5 @@
 ![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)
-![Version](https://img.shields.io/badge/version-v1.1.0-success.svg)
+![Version](https://img.shields.io/badge/version-v1.2.0-success.svg)
 ![Markdown](https://img.shields.io/badge/markdown-100%25-black.svg)
 
 # Agent-A
@@ -186,9 +186,9 @@ These coordinate work instead of producing marketing deliverables.
 |------|----------------|
 | Team Leader | Plans execution and routes work |
 | Reviewer | Validates quality and completeness |
-| Legal Review | Reviews compliance and marketing claims |
+| Legal Review | Reviews claims, when the work contains any |
 | CMO | Business and strategic approval |
-| Release Manager | Final publication readiness |
+| Release Manager | Final publication readiness, when publishing |
 
 ---
 
@@ -200,6 +200,7 @@ Every specialist follows the same operating principles.
 - Execution Rules
 - Quality Gates
 - Handoff Rules
+- Method Standard (evidence labels, sources, missing data)
 - Output Standards
 
 Governance ensures every workflow remains transparent, consistent, and repeatable.
@@ -285,19 +286,16 @@ You can also call one specialist directly, for example
 You
  │
  ▼
-Team Leader ── reads your agent-a/ context, plans the minimum skills
- │
+Team Leader ── reads your agent-a/ context, plans the minimum skills,
+ │              screens the request for risk
  ▼
-Legal Review ── screens the request for risky claims
- │
- ▼
-Specialist Skills ── only the ones the task needs, passing decisions forward
- │
+Specialist Skills ── only the ones the task needs; each follows its method
+ │                   and labels every finding Verified, Inferred or Pending
  ▼
 Reviewer ── is it complete?
  │
  ▼
-Legal Review ── is every claim supported?
+Legal Review ── is every claim supported? (only when the work contains claims)
  │
  ▼
 CMO ── is it solving the right problem?
@@ -318,6 +316,9 @@ Market Research → ICP Research → Competitor Analysis → Product Positioning
 
 Every output becomes context for the next specialist.
 
+Reviewer and CMO always run. Legal Review and Release Manager run only when
+the work needs them, so a simple request doesn't go through five gates.
+
 ---
 
 # Repository Structure
@@ -333,6 +334,7 @@ Every output becomes context for the next specialist.
 │   ├── execution.md
 │   ├── quality-gates.md
 │   ├── handoff-rules.md
+│   ├── method-standard.md
 │   └── output-standard.md
 │
 ├── orchestra/                 # Team Leader + four gates
@@ -373,14 +375,15 @@ Every output becomes context for the next specialist.
 
 # Current Version
 
-**v1.1.0**
+**v1.2.0**
 
-- ✅ 10 specialist skills
+- ✅ 10 specialist skills, each with a method: inputs, data sources, steps, what to do when data is missing, output template
 - ✅ 5 orchestrators
 - ✅ Shared governance framework
 - ✅ Installable Claude plugin
 - ✅ Business context templates (`templates/`)
-- ✅ CI that validates structure and manifests
+- ✅ Risk-based gates: Reviewer and CMO always, Legal Review and Release Manager when needed
+- ✅ CI that validates structure, methods and manifests
 - ✅ Worked end-to-end example ([Tallyroute](examples/tallyroute/))
 
 ---
@@ -434,12 +437,12 @@ Teams can collaborate using the same framework or adapt it to their own marketin
 - Core Marketing Skills
 - Installable Claude plugin and business context templates
 
-## Phase 2 — next
+## Phase 2 ✅
 
 - A method for every skill: required inputs, data sources, what to do when data is missing, output template
 - Simpler gate flow
 
-## Phase 3
+## Phase 3 — next
 
 - Product Marketing
 - Demand Generation
