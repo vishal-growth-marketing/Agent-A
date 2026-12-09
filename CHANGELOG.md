@@ -6,6 +6,18 @@ The format is inspired by [Keep a Changelog](https://keepachangelog.com/) and fo
 
 ---
 
+## [Unreleased]
+
+### Changed
+
+- Roadmap: Phase 3 narrowed to Demand Generation, Sales Enablement and
+  pipeline measurement. Product Marketing folds into Product Positioning;
+  Customer Success and PR & Communications are out of scope.
+- Roadmap: added Phase 4 (proof): behaviour evals, real-world examples, and
+  a feedback-driven roadmap.
+
+---
+
 ## [1.2.0] - 2026-12-09
 
 ### Added

@@ -442,13 +442,23 @@ Teams can collaborate using the same framework or adapt it to their own marketin
 - A method for every skill: required inputs, data sources, what to do when data is missing, output template
 - Simpler gate flow
 
-## Phase 3 — next
+## Phase 3 — next: from marketing to pipeline
 
-- Product Marketing
-- Demand Generation
-- Sales Enablement
-- Customer Success
-- PR & Communications
+Today Agent-A stops at marketing assets. Phase 3 takes it to pipeline.
+
+- **Demand Generation**: turning the ICP and positioning into qualified demand across inbound, outbound and ABM
+- **Sales Enablement**: the marketing-to-sales handoff, so qualified demand becomes pipeline instead of leaking
+- **Pipeline measurement**: tracking every recommendation by its effect on qualified pipeline and revenue, not activity
+
+Product Marketing is covered by extending Product Positioning, not by a new skill. Customer Success and PR & Communications are out of scope: Agent-A stays focused on B2B growth.
+
+## Phase 4 — proof
+
+Structure is checked in CI. Behaviour is not, yet.
+
+- **Evals**: test cases that check each skill behaves as its method says. It stops when a required input is missing, labels findings, and doesn't invent data; Legal Review catches unsupported claims; CMO challenges the wrong goal
+- **Real-world examples**: Agent-A run by people outside the project on their own businesses, published with permission
+- **Feedback-driven roadmap**: after Phase 4, what gets built next comes from GitHub issues and real usage
 
 ---
 
