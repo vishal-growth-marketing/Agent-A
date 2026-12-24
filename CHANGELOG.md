@@ -15,6 +15,12 @@ The format is inspired by [Keep a Changelog](https://keepachangelog.com/) and fo
   AI tools (download ZIP and add as project knowledge), plus how to update.
   Works With and Quick Start now point to it.
 
+### Fixed
+
+- README: the ZIP steps for other AI tools now include every gate
+  (`orchestra/`) and the setup `templates/`, which were missing, and explain
+  `${CLAUDE_PLUGIN_ROOT}` and duplicate `SKILL.md` file names.
+
 ---
 
 ## [1.3.0] - 2026-12-09
