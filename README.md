@@ -54,17 +54,22 @@ On versions older than 2.1.275, run two commands instead:
 ### Option 3 — ChatGPT, Gemini, Cursor or any other AI tool
 
 1. On this page, click **Code → Download ZIP** and unzip it.
-2. Add these to your project's knowledge or files: the `governance/` folder,
-   `orchestra/team-leader/SKILL.md`, and the `skills/` you need.
-3. Start with:
-   > Act as Agent-A's Team Leader, following team-leader/SKILL.md. Help me create my Agent-A marketing context.
+2. Add these four folders to your project's knowledge or files:
+   `governance/`, `orchestra/`, `skills/` and `templates/`. If you hit a file
+   limit, keep the first two and `templates/`, and add only the skills you need.
+3. If your tool takes single files instead of folders, rename each `SKILL.md`
+   after its folder first (for example `cmo.md`), so they don't get mixed up.
+4. Start with:
+   > Act as Agent-A's Team Leader, following the team-leader skill file. Read `${CLAUDE_PLUGIN_ROOT}` as the top folder of the Agent-A files. If a file you need is missing, tell me instead of skipping it. Help me create my Agent-A marketing context.
 
-This works, but skills don't load on their own like they do in Claude.
+Claude is the recommended way to run Agent-A. In other tools, skills don't
+load on their own, so name the skill you want.
 
 ### Updating
 
 - **Claude app:** Customize → Plugins → the Agent-A marketplace → **Check for updates** (or turn on **Sync automatically**).
 - **Claude Code:** `/plugin marketplace update agent-a`
+- **ZIP:** download it again and replace the old files.
 
 ---
 
