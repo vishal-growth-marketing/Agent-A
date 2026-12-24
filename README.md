@@ -18,8 +18,59 @@ Instead of relying on one massive prompt, Agent-A breaks marketing into speciali
 
 ---
 
+# Get Agent-A
+
+Free and open source. Pick where you use Claude. Setup takes about two minutes.
+
+### Option 1 — Claude app (chat, desktop or web)
+
+1. In the sidebar, open **Customize → Plugins**.
+2. Click **Add marketplace** and paste:
+   ```text
+   vishal-growth-marketing/Agent-A
+   ```
+3. Find **Agent-A** in the list and click **Install**.
+4. Open a **new chat** and type `/agent-a` to see every skill, or just say:
+   > Help me create my Agent-A marketing context.
+
+No **Add marketplace** button? On Team and Enterprise plans your workspace
+admin manages plugins. Send them this page.
+
+### Option 2 — Claude Code
+
+Run this inside Claude Code (terminal, or the **Code** tab in the desktop app):
+
+```text
+/plugin install agent-a --marketplace vishal-growth-marketing/Agent-A
+```
+
+On versions older than 2.1.275, run two commands instead:
+
+```text
+/plugin marketplace add vishal-growth-marketing/Agent-A
+/plugin install agent-a@agent-a
+```
+
+### Option 3 — ChatGPT, Gemini, Cursor or any other AI tool
+
+1. On this page, click **Code → Download ZIP** and unzip it.
+2. Add these to your project's knowledge or files: the `governance/` folder,
+   `orchestra/team-leader/SKILL.md`, and the `skills/` you need.
+3. Start with:
+   > Act as Agent-A's Team Leader, following team-leader/SKILL.md. Help me create my Agent-A marketing context.
+
+This works, but skills don't load on their own like they do in Claude.
+
+### Updating
+
+- **Claude app:** Customize → Plugins → the Agent-A marketplace → **Check for updates** (or turn on **Sync automatically**).
+- **Claude Code:** `/plugin marketplace update agent-a`
+
+---
+
 ## Table of Contents
 
+- [Get Agent-A](#get-agent-a)
 - [See It Work](#see-it-work)
 - [Why Agent-A Exists](#why-agent-a-exists)
 - [Who Is Agent-A For?](#who-is-agent-a-for)
@@ -212,14 +263,10 @@ Governance ensures every workflow remains transparent, consistent, and repeatabl
 
 # Works With
 
-Agent-A ships as a **Claude plugin**, so it installs in one step in:
-
-- Claude Code (CLI, desktop and web)
-- Claude (claude.ai and the desktop app), where your organization allows plugins
-
-Every role is plain Markdown, so you can also load the files as project
-knowledge in ChatGPT Projects, Gemini Gems, Cursor or Windsurf. There,
-read `${CLAUDE_PLUGIN_ROOT}` in the files as "the root of this repository".
+- **Claude app** (chat, desktop, web) and **Claude Code**, as a plugin. See [Get Agent-A](#get-agent-a).
+- **ChatGPT Projects, Gemini Gems, Cursor, Windsurf**, as project knowledge.
+  Every role is plain Markdown. Read `${CLAUDE_PLUGIN_ROOT}` in the files as
+  "the root of this repository".
 
 ---
 
@@ -227,25 +274,7 @@ read `${CLAUDE_PLUGIN_ROOT}` in the files as "the root of this repository".
 
 ## Step 1 — Install
 
-In Claude Code (v2.1.275 or later):
-
-```text
-/plugin install agent-a --marketplace vishal-growth-marketing/Agent-A
-```
-
-On older versions, add the marketplace first, then install:
-
-```text
-/plugin marketplace add vishal-growth-marketing/Agent-A
-/plugin install agent-a@agent-a
-```
-
-To try it without installing, clone the repo and open it in Claude Code:
-
-```bash
-git clone https://github.com/vishal-growth-marketing/Agent-A.git
-cd Agent-A
-```
+Follow [Get Agent-A](#get-agent-a) for your tool.
 
 ---
 
@@ -264,6 +293,10 @@ Team Leader asks you a few questions and creates two files in that folder:
 
 Anything you don't know yet stays **Pending**. Agent-A never fills gaps
 with guesses.
+
+In a Claude app chat with no folder connected, there's nowhere to save
+these files, so Agent-A asks for your business facts in each new chat.
+Connect a folder (or use Claude Code) to keep them.
 
 ---
 
