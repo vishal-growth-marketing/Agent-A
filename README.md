@@ -1,5 +1,5 @@
 ![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)
-![Version](https://img.shields.io/badge/version-v1.3.0-success.svg)
+![Version](https://img.shields.io/badge/version-v1.3.1-success.svg)
 ![Markdown](https://img.shields.io/badge/markdown-100%25-black.svg)
 
 # Agent-A
@@ -420,7 +420,7 @@ the work needs them, so a simple request doesn't go through five gates.
 
 # Current Version
 
-**v1.3.0**
+**v1.3.1**
 
 - ✅ 13 specialist skills, each with a method: inputs, data sources, steps, what to do when data is missing, output template
 - ✅ From marketing to pipeline: Demand Generation, Sales Enablement, Pipeline Measurement
@@ -502,6 +502,7 @@ Product Marketing is covered by extending Product Positioning with offer messagi
 ## Phase 4 — next: proof
 
 Structure is checked in CI. Behaviour is not, yet.
+See the [monthly build plan](docs/build-plan.md), updated every Friday.
 
 - **Evals**: test cases that check each skill behaves as its method says. It stops when a required input is missing, labels findings, and doesn't invent data; Legal Review catches unsupported claims; CMO challenges the wrong goal
 - **Real-world examples**: Agent-A run by people outside the project on their own businesses, published with permission
