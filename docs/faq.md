@@ -35,10 +35,8 @@ You need your own plan for the AI tool you run it in.
 
 ## Can I use the Agent-A name?
 
-You can say your work is "built with Agent-A". The MIT License covers the
-files, not the name, and trademark registration for Agent-A is in process. Please
-give a modified version its own name, and don't suggest it is the official
-project.
+You can say your work is "built with Agent-A". Please give a modified version
+its own name, and don't suggest it is the official project.
 
 ---
 

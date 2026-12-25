@@ -620,10 +620,8 @@ Rather than teaching AI with isolated prompts, Agent-A provides a structured ope
 work, under the [MIT License](LICENSE). Keep the copyright notice with any
 copy.
 
-**Name:** the MIT License covers the files, not the Agent-A name. Trademark
-registration for Agent-A, the open-source marketing system, is in process. You
-may say your work is "built with Agent-A". Please give a modified version its
-own name, and don't suggest it is the official project.
+**Name:** you may say your work is "built with Agent-A". Please give a modified
+version its own name, and don't suggest it is the official project.
 
 Agent-A is independent. Other company and product names belong to their owners
 and are mentioned only to describe or compare.
