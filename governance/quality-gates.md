@@ -221,7 +221,7 @@ Work redone after a strike must open with the role's acknowledgement. If it
 doesn't, return it.
 
 A third strike for the same role in one task is a BLOCK, and the role is
-retired for that task.
+retired for that task. Later gates wait until the user decides.
 
 ---
 

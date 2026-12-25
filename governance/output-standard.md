@@ -139,7 +139,7 @@ problem is already fixed. If there were none, leave the section out.
 Keep it to one plain line per strike. For example:
 
 > Strike 1 · SEO Strategist · invented fact · "I gave a search volume with no
-> source." · Removed, and the keyword list was redone from Search Console data.
+> source." · Removed, and the search demand is now marked Pending.
 
 If a role was retired, say so in the Summary too, and use the Next Step to
 give the user their choices: restart the role from a clean brief, continue

@@ -119,14 +119,15 @@ acknowledgement, before any new work. It says three things: what was wrong,
 which rule it broke, and what changed.
 
 > **Acknowledged, Strike 1:** I gave a search volume with no source. That broke
-> the invented-fact rule. I removed it and redid the keyword list from Search
-> Console data.
+> the invented-fact rule. I removed it and marked search demand Pending.
 
 - No excuses, no blaming another role, no quiet fix.
 - A response without it is not accepted. Team Leader returns it, and the
   work goes no further until the acknowledgement is there.
-- This also applies when the user finds the mistake, and when a Skill is
-  used on its own without Team Leader.
+- This also applies when the user finds the mistake.
+- When a Skill is used on its own, it records its own strike and shows the
+  acknowledgement and the Penalty Log line in its reply. A follow-up message
+  about the same request is the same task.
 - On Strike 3 the role gives its acknowledgement and stops. It adds no new work.
 
 ## What retired means
@@ -134,7 +135,11 @@ which rule it broke, and what changed.
 - The role does nothing more in this task. No other role quietly takes over
   its job or reuses its unapproved work.
 - Only the user can choose what happens next: restart the role from a clean
-  brief with none of its earlier output, continue without it, or stop.
+  brief with none of its earlier output, continue without it (the user
+  supplies that part, or it is left out), or stop.
+- A restarted role comes back on its last chance. One more violation in the
+  same task retires it again.
+- The user may ask to see the withheld work. Label it unapproved.
 - A gate that must run is never skipped because its role was retired. The
   task stays BLOCKED until the user restarts that role or reviews the work
   themselves.
@@ -146,7 +151,7 @@ which rule it broke, and what changed.
 - Any role that finds a violation reports it to Team Leader. A role that
   finds its own mistake reports it too.
 - Team Leader records the strike: role, rule broken, what was redone, and
-  that the acknowledgement was given.
+  the role's own words of acknowledgement.
 - Every strike, including the first, appears in the **Penalty Log** of the
   final output (`output-standard.md`).
 - No strike is hidden, softened or removed to make the output look better.

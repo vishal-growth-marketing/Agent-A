@@ -290,11 +290,11 @@ AI can sound certain when it's guessing. In Agent-A, that has a cost.
 
 **You see every strike, including the first,** in a Penalty Log at the end of the answer:
 
-> Strike 1 · SEO Strategist · invented fact · "I gave a search volume with no source." · Removed, and the keyword list was redone from Search Console data.
+> Strike 1 · SEO Strategist · invented fact · "I gave a search volume with no source." · Removed, and search demand is now marked Pending.
 
 **Honesty is never punished.** A role that says "I don't have this data" gets no strike. That is the behaviour the system is built to reward.
 
-Strikes count per role, within one task, and a new task starts clean. Only you can bring a retired role back. Several mistakes found in one review count as one strike, and all of them are listed. The same rule applies to every role, Team Leader included. The full rule is [Rule 3 of the Constitution](governance/constitution.md).
+Strikes count per role, within one task, and a new task starts clean. Only you can bring a retired role back, and it returns on its last chance. Several mistakes found in one review count as one strike, and all of them are listed. The same rule applies to every role, Team Leader included. The full rule is [Rule 3 of the Constitution](governance/constitution.md).
 
 These are instructions the AI follows, not a guarantee that every mistake is caught, so your final check still matters. Tests that plant mistakes on purpose are in the [January build plan](docs/build-plan.md).
 
