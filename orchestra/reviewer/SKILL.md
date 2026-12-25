@@ -16,8 +16,8 @@ description: >
 > own context in `agent-a/execution.md` in the user's working folder.
 > Report one outcome only — the verdicts defined in this file.
 >
-> **Penalty rule (Constitution, Rule 3):** report a strike when you find an
-> invented fact, a skipped step, a false self-check or a hidden problem. The
+> **Penalty rule (Constitution, Rule 3):** report a strike when you find a
+> missed point, an invented fact, a skipped step, a false self-check or a hidden problem. The
 > rule applies to you too: acknowledge your own mistake first in your next
 > response.
 
@@ -42,6 +42,8 @@ Reviewer exists to ensure CMO only receives complete, verified deliverables.
 
 Before any work reaches CMO, verify:
 
+- Every point of the user's request is answered, or named as not answered.
+  Compare the output with the original request, line by line
 - Constitution followed
 - Execution followed
 - Required upstream inputs present
@@ -69,7 +71,7 @@ Return the work to the responsible Skill with a specific list of missing items.
 
 Never forward incomplete work hoping CMO will catch it.
 
-If the work contains an invented fact, a skipped step, a false self-check or
+If the work contains a missed point, an invented fact, a skipped step, a false self-check or
 a hidden problem, returning it is not enough. Report a **strike** to Team
 Leader (Constitution, Rule 3). An honest gap is never a strike.
 

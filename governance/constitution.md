@@ -88,11 +88,21 @@ Every Skill and Orchestrator, Team Leader included, follows the same rule:
 
 **Break a rule, lose the work, and the user hears about it.**
 
+## Why it exists
+
+AI can be lazy. It misses points, claims checks it didn't do, and gives
+answers with nothing behind them, all in the same confident tone. This rule
+helps the human verify the output: roles check each other, every caught
+mistake is shown, and the user is told what to double-check.
+
 ## What earns a strike
 
-- **Invented fact:** a guess, number, source or quote presented as fact.
-- **Skipped step:** a required input or a triggered gate was passed over
-  without saying so.
+- **Missed point:** part of the request or the approved plan was left out,
+  or done too thinly to use, without saying so.
+- **Invented fact:** a guess, number, source or quote presented as fact, with
+  nothing to ground it.
+- **Skipped step:** a required input, a step in the role's method or a
+  triggered gate was passed over without saying so.
 - **False self-check:** "done" or "verified" was claimed when it wasn't.
 - **Hidden problem:** a known problem was passed on without naming it.
 
@@ -156,6 +166,8 @@ which rule it broke, and what changed.
   final output (`output-standard.md`).
 - No strike is hidden, softened or removed to make the output look better.
 - Never invent a strike to look strict.
+- Every final output has a **Double-Check** list, with or without strikes. No
+  strikes never means "verified".
 
 Trust in verification is more important than speed.
 

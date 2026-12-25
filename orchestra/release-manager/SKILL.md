@@ -16,8 +16,8 @@ description: >
 > own context in `agent-a/execution.md` in the user's working folder.
 > Report one outcome only — the verdicts defined in this file.
 >
-> **Penalty rule (Constitution, Rule 3):** report a strike when you find an
-> invented fact, a skipped step, a false self-check or a hidden problem. The
+> **Penalty rule (Constitution, Rule 3):** report a strike when you find a
+> missed point, an invented fact, a skipped step, a false self-check or a hidden problem. The
 > rule applies to you too: acknowledge your own mistake first in your next
 > response.
 

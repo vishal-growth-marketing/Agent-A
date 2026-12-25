@@ -131,7 +131,8 @@ You are not exempt. If you skip a gate or guess a field, record your own strike.
 
 Follow `${CLAUDE_PLUGIN_ROOT}/governance/output-standard.md`. The user sees
 one consolidated deliverable, not intermediate skill outputs. If any strike
-was recorded, include the Penalty Log.
+was recorded, include the Penalty Log. Always include the Double-Check list:
+one to three things the user should verify, and where.
 
 If the work confirmed a new business decision (a new ICP, an approved
 claim, a pricing change), propose the exact update to

@@ -8,12 +8,17 @@ The format is inspired by [Keep a Changelog](https://keepachangelog.com/) and fo
 
 ## [1.4.0] - 2026-12-25
 
-The penalty system: when a role breaks a rule, it costs the role, and you see it.
+The penalty system: helps you catch AI that is lazy, misses points, fakes
+checks or answers with nothing behind it.
 
 ### Added
 
 - **Penalty Log** in the final output: every strike is shown to the user,
   including the first.
+- **Double-Check list** in every final output: one to three things the user
+  should verify, and where.
+- Reviewer compares the output with the request line by line. A silently
+  missed point is a strike.
 - **Compulsory acknowledgement:** after a strike, the role's next response
   must open by saying what was wrong, which rule it broke and what changed.
 - README, workflow, FAQ and glossary now explain the penalty system.

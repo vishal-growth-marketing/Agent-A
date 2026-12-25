@@ -272,8 +272,10 @@ confirms:
 
 ## When a Role Breaks a Rule
 
-Any role that invents a fact, skips a required step, fakes a self-check or
-hides a known problem gets a strike. Strikes count per role, within one task.
+AI can be lazy, miss points or answer with nothing behind it. The penalty
+system helps the human catch that. Any role that misses part of the request,
+invents a fact, skips a required step, fakes a self-check or hides a known
+problem gets a strike. Strikes count per role, within one task.
 
 | Strike | What happens |
 |---|---|
@@ -284,7 +286,8 @@ hides a known problem gets a strike. Strikes count per role, within one task.
 After every strike, the role's next response must open by acknowledging the
 mistake.
 
-Every strike appears in the Penalty Log of the final answer. Honest gaps
+Every strike appears in the Penalty Log of the final answer, and every answer
+has a Double-Check list of what the human should verify. Honest gaps
 never earn a strike. The full rule is Rule 3 in `governance/constitution.md`.
 
 ---

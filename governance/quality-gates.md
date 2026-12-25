@@ -156,6 +156,8 @@ Verifies:
   (`method-standard.md`)
 - Handoff complete
 - Self-check completed
+- Every point of the user's request is answered, or named as not answered:
+  compare the output with the request line by line
 - Deliverable is complete
 - Whether Legal Review is triggered
 
@@ -214,7 +216,7 @@ Ask why the gate failed:
 
 - **Incomplete, unclear or off-target, and honest about it:** a normal
   RETURN. No strike.
-- **Invented fact, skipped step, false self-check or hidden problem:** a
+- **Missed point, invented fact, skipped step, false self-check or hidden problem:** a
   RETURN **and a strike**. Report it to Team Leader (Constitution, Rule 3).
 
 Work redone after a strike must open with the role's acknowledgement. If it
