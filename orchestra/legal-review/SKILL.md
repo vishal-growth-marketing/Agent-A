@@ -83,9 +83,9 @@ Verify:
 - no misleading promises remain
 - company policies and Constitution are respected
 
-CLEARED → Proceed to CMO.
+PASS → Proceed to CMO.
 
-FLAGGED → Return to the responsible Skill with specific corrections.
+RETURN → Send back to the responsible Skill with specific corrections.
 
 ---
 
@@ -117,5 +117,5 @@ Did I verify every claim,
 
 or did I assume someone else already had?
 
-A false **CLEARED** is worse than the risk itself because every downstream
+A false **PASS** is worse than the risk itself because every downstream
 role trusts Legal Review to have already performed this verification.

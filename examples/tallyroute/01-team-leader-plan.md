@@ -41,7 +41,7 @@ whether "double traffic" is the right goal at all.
 | 1 | ICP Research | SEO can't target "home service businesses" (SEO's METHOD lists the ICP as a **Stop** input) | Execution §3, CRM table | Primary ICP, exclusions, handoff for SEO |
 | 2 | SEO Strategist | The task asked for it | ICP handoff, Execution §2, §4, §8 | Search strategy aimed at the ICP |
 | 3 | Reviewer | Always runs | Steps 1–2 | PASS / RETURN |
-| 4 | Legal Review | Triggered: an SEO strategy proposes page titles and copy that buyers will read | Step 2 | CLEARED / FLAGGED |
+| 4 | Legal Review | Triggered: an SEO strategy proposes page titles and copy that buyers will read | Step 2 | PASS / RETURN |
 | 5 | CMO | Always runs | Everything | Verdict |
 
 **Skipped on purpose:**

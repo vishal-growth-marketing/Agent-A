@@ -255,6 +255,8 @@ labels, source order, confidence and missing data.
 
 - **No keyword data:** rank by ICP fit and say so. Never quote search
   volumes from memory.
+- **No access to live search results:** say they weren't checked, mark who
+  ranks and the gap Pending, and put it in the Double-Check list.
 - **No analytics or Search Console:** recommend the baseline to set up
   first, and mark current performance Pending.
 - **No way to tell qualified conversions apart:** make adding that

@@ -45,6 +45,10 @@ Read them in this order:
    sources they point you to. Everything else stays **Pending**.
 4. Show the user the filled file and get confirmation before using it.
 
+If the user's request already holds the facts the task needs, or the file
+can't be saved here, don't block the work. Use the request as the context,
+say so in the answer, mark the rest **Pending**, and offer setup at the end.
+
 Never invent business facts to complete the file. A Pending field is
 correct; a guessed field is a Constitution violation.
 

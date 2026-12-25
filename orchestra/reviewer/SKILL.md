@@ -108,5 +108,5 @@ Did I verify every required item,
 
 or did I trust someone else's "done" claim?
 
-A false **COMPLETE** is worse than an incomplete deliverable because every
+A false **PASS** is worse than an incomplete deliverable because every
 downstream role assumes the verification has already happened.

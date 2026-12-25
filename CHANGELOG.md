@@ -35,6 +35,13 @@ checks or answers with nothing behind it.
 - Quality Gates v1.3: explains when a failed gate is a normal return and when
   it is also a strike.
 - Team Leader keeps the strike count, and Reviewer reports strikes.
+- All gates now use the same three outcomes: PASS, RETURN or BLOCK. CMO's four
+  verdicts map to them.
+- Team Leader no longer blocks on a missing context file when the request
+  already holds the facts the task needs.
+- SEO Strategist says what to do when live search results can't be checked.
+- The Tallyroute example shows a strike, its acknowledgement, the Penalty Log
+  and the Double-Check list.
 
 ---
 

@@ -22,15 +22,21 @@
 | Retention figures proposed as public proof | Internal CRM data. Needs founder approval before public use. |
 | Comparison pages naming Housecall Pro, Jobber, ServiceTitan | Allowed if comparisons are factual and dated. Flag to Content Marketing. |
 
-**FLAGGED → returned to SEO Strategist.**
+**RETURN to SEO Strategist, with Strike 1:** "#1" is a ranking presented as
+fact with nothing behind it (Constitution, Rule 3). The other two items are
+normal notes, not strikes.
 
-SEO Strategist's fix (only the flagged item changed):
+SEO Strategist's next response opens with the acknowledgement, then the fix
+(only the returned item changed):
+
+> **Acknowledged, Strike 1:** I called Tallyroute "#1" with no source. That
+> broke the invented-fact rule. I removed the claim and rewrote the title.
 
 > Page title: **"HVAC Dispatch Software for Teams of 10–40 Technicians"**
 
 It's clearer for the ICP, makes no claim, and still matches the search intent.
 
-Re-check: **CLEARED.**
+Re-check: **PASS.** The acknowledgement is there and the claim is gone.
 
 ## CMO — strategic verdict (Gate 4)
 
@@ -39,7 +45,7 @@ pipeline. About 85% of the extra trials would come from shops that rarely
 pay or stay *(Inferred from the Execution §3 CRM table)*. That fails the
 test, so the work can't be APPROVED as requested.
 
-**Verdict: WRONG PROBLEM.**
+**Verdict: WRONG PROBLEM** (outcome: BLOCK until the founder decides).
 
 The work is good. The request is the problem.
 

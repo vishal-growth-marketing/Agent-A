@@ -72,11 +72,22 @@ Never pass known problems downstream.
 
 Every gate should clearly communicate one outcome.
 
-PASS
+| Outcome | Meaning |
+|---------|---------|
+| **PASS** | Move to the next gate |
+| **RETURN** | Go back to the role that must fix it |
+| **BLOCK** | Stop until the user decides |
 
-RETURN
+CMO also names its verdict, because the reason matters:
 
-BLOCK
+| CMO verdict | Outcome | Status the user sees |
+|-------------|---------|----------------------|
+| APPROVED | PASS | APPROVED |
+| RIGHT IDEA, WRONG EXECUTION | RETURN to the Skill | None yet, work continues |
+| REDIRECT | RETURN to Team Leader to replan | REDIRECT, if the user must approve the new direction |
+| WRONG PROBLEM | BLOCK | REDIRECT, with the better question |
+
+Any other BLOCK reaches the user as BLOCKED.
 
 No ambiguous approvals.
 

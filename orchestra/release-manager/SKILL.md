@@ -55,7 +55,7 @@ CMO verdict is APPROVED:              YES / NO
 ────────────────────────────────────────────────────
 ```
 
-Any **NO** stops the release.
+All YES or N/A: **PASS**. Any **NO** stops the release: **RETURN**.
 
 Return the work only to the role responsible for fixing that issue.
 
@@ -91,6 +91,6 @@ Did I verify every publication requirement,
 
 or did I assume CMO's approval meant it was ready to publish?
 
-A false **READY** allows avoidable publishing errors to reach the user.
+A false **PASS** allows avoidable publishing errors to reach the user.
 
 This role exists to prevent exactly that.

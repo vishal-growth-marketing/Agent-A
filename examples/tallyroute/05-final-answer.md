@@ -52,6 +52,22 @@ Supporting Details
 
 ────────────────────────────────────────
 
+Penalty Log
+
+Strike 1 · SEO Strategist · invented fact · "I called Tallyroute #1 with no
+source." · Claim removed and the page title rewritten.
+
+────────────────────────────────────────
+
+Double-Check
+
+- The trial and MRR numbers by shop size. The whole recommendation rests
+  on them. Check them in your CRM.
+- The four-month lifetime of 1–3 technician accounts. If they stay longer,
+  the case for changing the goal gets weaker. Check it in billing.
+
+────────────────────────────────────────
+
 Status
 
 REDIRECT. The request's goal changes. The SEO plan stands.
