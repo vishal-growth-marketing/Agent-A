@@ -8,6 +8,11 @@ The format is inspired by [Keep a Changelog](https://keepachangelog.com/) and fo
 
 ## [Unreleased]
 
+### Added
+
+- `docs/build-plan.md`: monthly build plan for January to March 2027, with one
+  update every Friday. Linked from the roadmap.
+
 ### Changed
 
 - README: new **Get Agent-A** section at the top, with install steps for the
