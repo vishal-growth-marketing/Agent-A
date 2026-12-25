@@ -14,7 +14,11 @@ The format is inspired by [Keep a Changelog](https://keepachangelog.com/) and fo
   marketing. README and FAQ updated.
 - Build plan: five pilot users start on 18 January instead of February. Settled
   decisions and key dates added.
-- FAQ: Agent-A is not connected to Ahrefs.
+- FAQ: Agent-A is not connected to Ahrefs. New answers on the pilot, client
+  work, the name, ownership of output, privacy, publishing, legal advice and
+  reporting mistakes.
+- README: pilot invitation, and a License and Name section.
+- LICENSE names Vishal Solanki as the copyright holder.
 
 ---
 

@@ -15,6 +15,80 @@ Ahrefs or to its AI marketing agent, which was also called "Agent A".
 
 ---
 
+## Can I join the pilot?
+
+Yes, if you work in GTM, SEO or digital marketing and already use Claude. You
+run Agent-A on one real job and tell us what it missed. Pilots start on
+18 January 2027, with five places.
+
+[DM Vishal Solanki on LinkedIn](https://www.linkedin.com/in/vishal-solanki/) and say which field you work in.
+
+---
+
+## Is Agent-A free? Can I use it for client work?
+
+Yes to both. It is released under the MIT License, so you can use it, change it
+and use it in paid work. Keep the copyright notice with any copy of the files.
+You need your own plan for the AI tool you run it in.
+
+---
+
+## Can I use the Agent-A name?
+
+You can say your work is "built with Agent-A". The MIT License covers the
+files, not the name, and trademark registration for Agent-A is in process. Please
+give a modified version its own name, and don't suggest it is the official
+project.
+
+---
+
+## Who owns what Agent-A produces for me?
+
+The Agent-A project claims no rights over your output. Your AI provider's terms
+and the law where you work still apply. AI can also repeat wording that belongs
+to someone else, so check important copy before you publish it.
+
+---
+
+## Where does my business data go?
+
+Agent-A has no server and no tracking. It is a set of text files that your AI
+tool reads, so your data is handled under that tool's terms. Your business
+context is saved in the `agent-a/` folder on your side. Don't put that folder in
+a public repository.
+
+---
+
+## Will Agent-A replace my marketer or guarantee leads?
+
+No. It is built for people who can judge the output. It does not guarantee
+leads, rankings or revenue.
+
+---
+
+## Does Agent-A publish or send anything?
+
+It is built to plan, draft and check work, and a human approves it. It has no
+publishing tools of its own.
+
+---
+
+## Is Legal Review real legal advice?
+
+No. It is an AI check for risky or unsupported claims. Ask a qualified lawyer
+about anything that matters.
+
+---
+
+## What if Agent-A gets something wrong?
+
+Expect that sometimes. Check the Double-Check list in every answer. If a role
+missed something or made it up without a strike, [open an
+issue](https://github.com/vishal-growth-marketing/Agent-A/issues). Leave out
+private business details, because issues are public.
+
+---
+
 ## Why was Agent-A created?
 
 Most AI workflows rely on a single prompt or a general-purpose assistant to perform every marketing task.
@@ -187,11 +261,11 @@ Organizations can adapt workflows to their own processes while preserving the co
 
 ## Which AI models are supported?
 
-Agent-A is model-agnostic.
+Claude is the recommended way to run Agent-A, because it installs as a plugin
+and the skills load on their own.
 
-It is designed to work with modern AI assistants that support project knowledge and structured instructions.
-
-The framework is not tied to any single AI provider or model.
+The files are plain text, so you can also add them to ChatGPT, Gemini, Cursor
+and others from the ZIP. That route is manual and has not been tested yet.
 
 ---
 
