@@ -6,19 +6,23 @@ The format is inspired by [Keep a Changelog](https://keepachangelog.com/) and fo
 
 ---
 
-## [Unreleased]
+## [1.4.0] - 2026-12-25
+
+The penalty system: when a role breaks a rule, it costs the role, and you see it.
 
 ### Added
 
 - **Penalty Log** in the final output: every strike is shown to the user,
   including the first.
+- **Compulsory acknowledgement:** after a strike, the role's next response
+  must open by saying what was wrong, which rule it broke and what changed.
 - README, workflow, FAQ and glossary now explain the penalty system.
 
 ### Changed
 
 - Constitution v1.2: Rule 3 is now **Penalty and Accountability**, with three
-  strikes per role within a task: redo, recheck and tell the user, then block.
-  It defines what earns a strike and protects honest gaps.
+  strikes per role within a task: redo, recheck and tell the user, then retire
+  the role for that task. Only the user can bring it back. The rule defines what earns a strike and protects honest gaps.
 - Output Standard v1.1: violations are no longer hidden from the user.
 - Quality Gates v1.3: explains when a failed gate is a normal return and when
   it is also a strike.

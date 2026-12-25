@@ -279,7 +279,10 @@ hides a known problem gets a strike. Strikes count per role, within one task.
 |---|---|
 | **1** | The work is stopped and redone from the mistake |
 | **2** | Everything that role did is checked again, and you're told before it continues |
-| **3** | Its work is blocked until you decide |
+| **3** | The role is **retired** for the rest of the task, and you decide how to continue |
+
+After every strike, the role's next response must open by acknowledging the
+mistake.
 
 Every strike appears in the Penalty Log of the final answer. Honest gaps
 never earn a strike. The full rule is Rule 3 in `governance/constitution.md`.

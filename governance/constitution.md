@@ -110,13 +110,43 @@ named in the Penalty Log. A new violation after the redo is the next strike.
 |--------|--------------|
 | **1** | The work is stopped and redone from the point of the violation. Unaffected work is kept. |
 | **2** | Everything that role produced in this task is checked again. Team Leader restates the broken rule to the role and tells the user before continuing. |
-| **3** | **BLOCKED.** The role's work does not move forward until the user decides: supply the missing facts, narrow the task, or stop. |
+| **3** | **RETIRED.** The role is out for the rest of this task. Its unapproved work is not used, and the task is BLOCKED until the user decides how to continue. |
+
+## Acknowledgement is compulsory
+
+After every strike, the role's next response **opens** with an
+acknowledgement, before any new work. It says three things: what was wrong,
+which rule it broke, and what changed.
+
+> **Acknowledged, Strike 1:** I gave a search volume with no source. That broke
+> the invented-fact rule. I removed it and redid the keyword list from Search
+> Console data.
+
+- No excuses, no blaming another role, no quiet fix.
+- A response without it is not accepted. Team Leader returns it, and the
+  work goes no further until the acknowledgement is there.
+- This also applies when the user finds the mistake, and when a Skill is
+  used on its own without Team Leader.
+- On Strike 3 the role gives its acknowledgement and stops. It adds no new work.
+
+## What retired means
+
+- The role does nothing more in this task. No other role quietly takes over
+  its job or reuses its unapproved work.
+- Only the user can choose what happens next: restart the role from a clean
+  brief with none of its earlier output, continue without it, or stop.
+- A gate that must run is never skipped because its role was retired. The
+  task stays BLOCKED until the user restarts that role or reviews the work
+  themselves.
+- If Team Leader is retired, it tells the user and stops.
+- Retirement ends with the task. A new task starts with no strikes.
 
 ## How a strike is handled
 
 - Any role that finds a violation reports it to Team Leader. A role that
   finds its own mistake reports it too.
-- Team Leader records the strike: role, rule broken, what was redone.
+- Team Leader records the strike: role, rule broken, what was redone, and
+  that the acknowledgement was given.
 - Every strike, including the first, appears in the **Penalty Log** of the
   final output (`output-standard.md`).
 - No strike is hidden, softened or removed to make the output look better.

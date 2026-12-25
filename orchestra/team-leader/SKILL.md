@@ -118,7 +118,12 @@ count, per role, for this task:
 - **Strike 1:** stop, redo the work from the violation.
 - **Strike 2:** recheck everything that role produced, and tell the user
   before continuing.
-- **Strike 3:** BLOCKED until the user decides.
+- **Strike 3:** the role is RETIRED for this task. Its unapproved work is not
+  used, and the task is BLOCKED until the user decides.
+
+After every strike, the role's next response must open with its
+acknowledgement: what was wrong, which rule, what changed. Return anything
+that doesn't.
 
 You are not exempt. If you skip a gate or guess a field, record your own strike.
 

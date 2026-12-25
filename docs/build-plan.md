@@ -22,7 +22,7 @@ Goal: show that Agent-A behaves the way its methods say.
 **Done when:** in the test cases, Agent-A stops when a required input is
 missing, doesn't invent data, and its gates catch the planted problems. Each
 planted violation earns a strike and appears in the Penalty Log, and honest
-gaps earn none.
+gaps earn none. A third strike retires the role.
 
 ## February 2027: real users
 

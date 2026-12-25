@@ -217,7 +217,11 @@ Ask why the gate failed:
 - **Invented fact, skipped step, false self-check or hidden problem:** a
   RETURN **and a strike**. Report it to Team Leader (Constitution, Rule 3).
 
-A third strike for the same role in one task is a BLOCK.
+Work redone after a strike must open with the role's acknowledgement. If it
+doesn't, return it.
+
+A third strike for the same role in one task is a BLOCK, and the role is
+retired for that task.
 
 ---
 

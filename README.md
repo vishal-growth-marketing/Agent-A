@@ -1,5 +1,5 @@
 ![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)
-![Version](https://img.shields.io/badge/version-v1.3.1-success.svg)
+![Version](https://img.shields.io/badge/version-v1.4.0-success.svg)
 ![Markdown](https://img.shields.io/badge/markdown-100%25-black.svg)
 
 # Agent-A
@@ -12,7 +12,7 @@ Agent-A is an open-source framework that transforms AI from a general-purpose as
 
 Instead of relying on one massive prompt, Agent-A breaks marketing into specialized roles, structured workflows, and human-governed decision-making to produce consistent, transparent, and repeatable marketing outcomes.
 
-**And when a role breaks a rule, it gets a penalty.** Invent a fact, skip a step or fake a check, and the work is stopped, redone and shown to you. Three strikes and it's blocked until you decide. [See the penalty system](#the-penalty-system).
+**And when a role breaks a rule, it gets a penalty.** Invent a fact, skip a step or fake a check, and the work is stopped, redone and shown to you. It must admit the mistake in its next response. Three strikes and it's retired from the task. [See the penalty system](#the-penalty-system).
 
 **13 Specialist Skills • 5 Orchestrators • Shared Governance • Three-Strike Penalty System**
 
@@ -284,15 +284,17 @@ AI can sound certain when it's guessing. In Agent-A, that has a cost.
 |---|---|
 | **1** | The work is stopped and redone from the mistake |
 | **2** | Everything that role did is checked again, and you're told before it continues |
-| **3** | Its work is blocked until you decide |
+| **3** | The role is **retired** for the rest of the task, and you decide how to continue |
+
+**Acknowledging the mistake is compulsory.** After a strike, the role's next response must open by saying what it got wrong, which rule it broke and what it changed. No acknowledgement, no progress.
 
 **You see every strike, including the first,** in a Penalty Log at the end of the answer:
 
-> Strike 1 · SEO Strategist · invented fact: a search volume had no source · removed, and the keyword list was redone from Search Console data.
+> Strike 1 · SEO Strategist · invented fact · "I gave a search volume with no source." · Removed, and the keyword list was redone from Search Console data.
 
 **Honesty is never punished.** A role that says "I don't have this data" gets no strike. That is the behaviour the system is built to reward.
 
-Strikes count per role, within one task. Several mistakes found in one review count as one strike, and all of them are listed. The same rule applies to every role, Team Leader included. The full rule is [Rule 3 of the Constitution](governance/constitution.md).
+Strikes count per role, within one task, and a new task starts clean. Only you can bring a retired role back. Several mistakes found in one review count as one strike, and all of them are listed. The same rule applies to every role, Team Leader included. The full rule is [Rule 3 of the Constitution](governance/constitution.md).
 
 These are instructions the AI follows, not a guarantee that every mistake is caught, so your final check still matters. Tests that plant mistakes on purpose are in the [January build plan](docs/build-plan.md).
 
@@ -452,7 +454,7 @@ the work needs them, so a simple request doesn't go through five gates.
 
 # Current Version
 
-**v1.3.1**
+**v1.4.0**
 
 - ✅ 13 specialist skills, each with a method: inputs, data sources, steps, what to do when data is missing, output template
 - ✅ From marketing to pipeline: Demand Generation, Sales Enablement, Pipeline Measurement

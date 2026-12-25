@@ -68,6 +68,9 @@ If the work contains an invented fact, a skipped step, a false self-check or
 a hidden problem, returning it is not enough. Report a **strike** to Team
 Leader (Constitution, Rule 3). An honest gap is never a strike.
 
+Work redone after a strike must open with the role's acknowledgement of the
+mistake. If it is missing, return the work.
+
 ---
 
 ## AUTHORITY

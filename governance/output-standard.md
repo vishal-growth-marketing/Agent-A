@@ -109,7 +109,8 @@ Supporting Details
 Penalty Log
 
 [Only if a strike was recorded. One line each:
-Strike number · role · rule broken · what was redone]
+Strike number · role · rule broken · the role's acknowledgement · what was redone.
+For Strike 3, add RETIRED]
 
 ────────────────────────────────────────
 
@@ -137,8 +138,12 @@ problem is already fixed. If there were none, leave the section out.
 
 Keep it to one plain line per strike. For example:
 
-> Strike 1 · SEO Strategist · invented fact: a search volume had no source ·
-> removed, and the keyword list was redone from Search Console data.
+> Strike 1 · SEO Strategist · invented fact · "I gave a search volume with no
+> source." · Removed, and the keyword list was redone from Search Console data.
+
+If a role was retired, say so in the Summary too, and use the Next Step to
+give the user their choices: restart the role from a clean brief, continue
+without it, or stop.
 
 ---
 
