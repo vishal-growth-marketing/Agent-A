@@ -102,7 +102,9 @@ work.
 
 ## The three strikes
 
-Strikes count per role, within one task.
+Strikes count per role, within one task. All violations found in the same
+review of one piece of work count as **one strike**, and every one of them is
+named in the Penalty Log. A new violation after the redo is the next strike.
 
 | Strike | What happens |
 |--------|--------------|

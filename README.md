@@ -292,7 +292,7 @@ AI can sound certain when it's guessing. In Agent-A, that has a cost.
 
 **Honesty is never punished.** A role that says "I don't have this data" gets no strike. That is the behaviour the system is built to reward.
 
-Strikes count per role, within one task. The same rule applies to every role, Team Leader included. The full rule is [Rule 3 of the Constitution](governance/constitution.md).
+Strikes count per role, within one task. Several mistakes found in one review count as one strike, and all of them are listed. The same rule applies to every role, Team Leader included. The full rule is [Rule 3 of the Constitution](governance/constitution.md).
 
 These are instructions the AI follows, not a guarantee that every mistake is caught, so your final check still matters. Tests that plant mistakes on purpose are in the [January build plan](docs/build-plan.md).
 
