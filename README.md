@@ -12,7 +12,9 @@ Agent-A is an open-source framework that transforms AI from a general-purpose as
 
 Instead of relying on one massive prompt, Agent-A breaks marketing into specialized roles, structured workflows, and human-governed decision-making to produce consistent, transparent, and repeatable marketing outcomes.
 
-**13 Specialist Skills • 5 Orchestrators • Shared Governance**
+**And when a role breaks a rule, it gets a penalty.** Invent a fact, skip a step or fake a check, and the work is stopped, redone and shown to you. Three strikes and it's blocked until you decide. [See the penalty system](#the-penalty-system).
+
+**13 Specialist Skills • 5 Orchestrators • Shared Governance • Three-Strike Penalty System**
 
 ⭐ If Agent-A helps you, please consider giving the repository a star.
 
@@ -85,6 +87,7 @@ load on their own, so name the skill you want.
 - [Specialist Skills](#specialist-skills)
 - [Orchestrators](#orchestrators)
 - [Governance](#governance)
+- [The Penalty System](#the-penalty-system)
 - [Works With](#works-with)
 - [Quick Start](#quick-start)
 - [How Agent-A Works](#how-agent-a-works)
@@ -255,7 +258,7 @@ These coordinate work instead of producing marketing deliverables.
 
 Every specialist follows the same operating principles.
 
-- Constitution
+- Constitution, including the [penalty system](#the-penalty-system)
 - Execution Rules
 - Quality Gates
 - Handoff Rules
@@ -263,6 +266,35 @@ Every specialist follows the same operating principles.
 - Output Standards
 
 Governance ensures every workflow remains transparent, consistent, and repeatable.
+
+---
+
+# The Penalty System
+
+AI can sound certain when it's guessing. In Agent-A, that has a cost.
+
+**A role earns a strike when it:**
+
+- presents a guess, number or source as fact
+- skips a required input or check without saying so
+- claims something is done or verified when it isn't
+- passes on a problem it knows about without naming it
+
+| Strike | What happens |
+|---|---|
+| **1** | The work is stopped and redone from the mistake |
+| **2** | Everything that role did is checked again, and you're told before it continues |
+| **3** | Its work is blocked until you decide |
+
+**You see every strike, including the first,** in a Penalty Log at the end of the answer:
+
+> Strike 1 · SEO Strategist · invented fact: a search volume had no source · removed, and the keyword list was redone from Search Console data.
+
+**Honesty is never punished.** A role that says "I don't have this data" gets no strike. That is the behaviour the system is built to reward.
+
+Strikes count per role, within one task. The same rule applies to every role, Team Leader included. The full rule is [Rule 3 of the Constitution](governance/constitution.md).
+
+These are instructions the AI follows, not a guarantee that every mistake is caught, so your final check still matters. Tests that plant mistakes on purpose are in the [January build plan](docs/build-plan.md).
 
 ---
 

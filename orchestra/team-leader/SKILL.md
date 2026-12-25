@@ -111,10 +111,22 @@ Every Skill follows its METHOD and
 Between skills, apply `${CLAUDE_PLUGIN_ROOT}/governance/handoff-rules.md`:
 pass decisions, not documents.
 
+**Apply the penalty rule** (Rule 3 in
+`${CLAUDE_PLUGIN_ROOT}/governance/constitution.md`). You keep the strike
+count, per role, for this task:
+
+- **Strike 1:** stop, redo the work from the violation.
+- **Strike 2:** recheck everything that role produced, and tell the user
+  before continuing.
+- **Strike 3:** BLOCKED until the user decides.
+
+You are not exempt. If you skip a gate or guess a field, record your own strike.
+
 ### 4. Deliver one answer
 
 Follow `${CLAUDE_PLUGIN_ROOT}/governance/output-standard.md`. The user sees
-one consolidated deliverable, not intermediate skill outputs.
+one consolidated deliverable, not intermediate skill outputs. If any strike
+was recorded, include the Penalty Log.
 
 If the work confirmed a new business decision (a new ICP, an approved
 claim, a pricing change), propose the exact update to

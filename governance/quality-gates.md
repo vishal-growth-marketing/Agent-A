@@ -1,6 +1,6 @@
 # QUALITY GATES
 
-### Version: 1.2
+### Version: 1.3
 ### Owner: Team Leader
 ### Status: LIVE — Every deliverable must pass these gates before moving forward.
 
@@ -208,6 +208,17 @@ Only the failed issues should be corrected.
 
 Previously approved work should not be recreated.
 
+## Return or strike?
+
+Ask why the gate failed:
+
+- **Incomplete, unclear or off-target, and honest about it:** a normal
+  RETURN. No strike.
+- **Invented fact, skipped step, false self-check or hidden problem:** a
+  RETURN **and a strike**. Report it to Team Leader (Constitution, Rule 3).
+
+A third strike for the same role in one task is a BLOCK.
+
 ---
 
 # SELF-CHECK
@@ -226,6 +237,6 @@ the gate has not passed.
 
 ---
 
-*Quality Gates v1.2*
+*Quality Gates v1.3*
 
 *Quality is verified, not assumed.*

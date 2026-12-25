@@ -270,6 +270,22 @@ confirms:
 
 ---
 
+## When a Role Breaks a Rule
+
+Any role that invents a fact, skips a required step, fakes a self-check or
+hides a known problem gets a strike. Strikes count per role, within one task.
+
+| Strike | What happens |
+|---|---|
+| **1** | The work is stopped and redone from the mistake |
+| **2** | Everything that role did is checked again, and you're told before it continues |
+| **3** | Its work is blocked until you decide |
+
+Every strike appears in the Penalty Log of the final answer. Honest gaps
+never earn a strike. The full rule is Rule 3 in `governance/constitution.md`.
+
+---
+
 ## Final Human Approval
 
 The final decision always belongs to the human.

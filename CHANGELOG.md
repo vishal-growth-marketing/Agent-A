@@ -6,6 +6,26 @@ The format is inspired by [Keep a Changelog](https://keepachangelog.com/) and fo
 
 ---
 
+## [Unreleased]
+
+### Added
+
+- **Penalty Log** in the final output: every strike is shown to the user,
+  including the first.
+- README, workflow, FAQ and glossary now explain the penalty system.
+
+### Changed
+
+- Constitution v1.2: Rule 3 is now **Penalty and Accountability**, with three
+  strikes per role within a task: redo, recheck and tell the user, then block.
+  It defines what earns a strike and protects honest gaps.
+- Output Standard v1.1: violations are no longer hidden from the user.
+- Quality Gates v1.3: explains when a failed gate is a normal return and when
+  it is also a strike.
+- Team Leader keeps the strike count, and Reviewer reports strikes.
+
+---
+
 ## [1.3.1] - 2026-12-25
 
 Easier to install, and a public build plan. No changes to the skills.

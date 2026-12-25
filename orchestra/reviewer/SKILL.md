@@ -64,6 +64,10 @@ Return the work to the responsible Skill with a specific list of missing items.
 
 Never forward incomplete work hoping CMO will catch it.
 
+If the work contains an invented fact, a skipped step, a false self-check or
+a hidden problem, returning it is not enough. Report a **strike** to Team
+Leader (Constitution, Rule 3). An honest gap is never a strike.
+
 ---
 
 ## AUTHORITY
