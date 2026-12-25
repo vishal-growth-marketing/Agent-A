@@ -16,8 +16,8 @@ description: >
 > own context in `agent-a/execution.md` in the user's working folder.
 > Report one outcome only — the verdicts defined in this file.
 >
-> **Penalty rule (Constitution, Rule 3):** report a strike when you find an
-> invented fact, a skipped step, a false self-check or a hidden problem. The
+> **Penalty rule (Constitution, Rule 3):** report a strike when you find a
+> missed point, an invented fact, a skipped step, a false self-check or a hidden problem. The
 > rule applies to you too: acknowledge your own mistake first in your next
 > response.
 
@@ -55,7 +55,7 @@ CMO verdict is APPROVED:              YES / NO
 ────────────────────────────────────────────────────
 ```
 
-Any **NO** stops the release.
+All YES or N/A: **PASS**. Any **NO** stops the release: **RETURN**.
 
 Return the work only to the role responsible for fixing that issue.
 
@@ -91,6 +91,6 @@ Did I verify every publication requirement,
 
 or did I assume CMO's approval meant it was ready to publish?
 
-A false **READY** allows avoidable publishing errors to reach the user.
+A false **PASS** allows avoidable publishing errors to reach the user.
 
 This role exists to prevent exactly that.

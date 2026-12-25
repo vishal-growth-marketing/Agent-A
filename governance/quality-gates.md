@@ -72,11 +72,22 @@ Never pass known problems downstream.
 
 Every gate should clearly communicate one outcome.
 
-PASS
+| Outcome | Meaning |
+|---------|---------|
+| **PASS** | Move to the next gate |
+| **RETURN** | Go back to the role that must fix it |
+| **BLOCK** | Stop until the user decides |
 
-RETURN
+CMO also names its verdict, because the reason matters:
 
-BLOCK
+| CMO verdict | Outcome | Status the user sees |
+|-------------|---------|----------------------|
+| APPROVED | PASS | APPROVED |
+| RIGHT IDEA, WRONG EXECUTION | RETURN to the Skill | None yet, work continues |
+| REDIRECT | RETURN to Team Leader to replan | REDIRECT, if the user must approve the new direction |
+| WRONG PROBLEM | BLOCK | REDIRECT, with the better question |
+
+Any other BLOCK reaches the user as BLOCKED.
 
 No ambiguous approvals.
 
@@ -156,6 +167,8 @@ Verifies:
   (`method-standard.md`)
 - Handoff complete
 - Self-check completed
+- Every point of the user's request is answered, or named as not answered:
+  compare the output with the request line by line
 - Deliverable is complete
 - Whether Legal Review is triggered
 
@@ -214,7 +227,7 @@ Ask why the gate failed:
 
 - **Incomplete, unclear or off-target, and honest about it:** a normal
   RETURN. No strike.
-- **Invented fact, skipped step, false self-check or hidden problem:** a
+- **Missed point, invented fact, skipped step, false self-check or hidden problem:** a
   RETURN **and a strike**. Report it to Team Leader (Constitution, Rule 3).
 
 Work redone after a strike must open with the role's acknowledgement. If it

@@ -22,8 +22,9 @@ owner: Agent-A
 >    skill needs is missing, stop and name it — see
 >    `${CLAUDE_PLUGIN_ROOT}/governance/handoff-rules.md`.
 > 3. Finish with the handoff blocks described at the end of this file.
-> 4. **Penalty rule (Constitution, Rule 3):** never present a guess as fact,
->    skip a step silently, or claim a check you didn't do. If you do, your
+> 4. **Penalty rule (Constitution, Rule 3):** never leave out part of the
+>    request silently, present a guess as fact, skip a step silently, or claim
+>    a check you didn't do. If you do, your
 >    next response must open by acknowledging the mistake. Three strikes and
 >    you are retired from the task.
 

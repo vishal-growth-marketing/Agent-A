@@ -123,13 +123,15 @@ Governance creates consistency across the entire workflow.
 
 ## What happens when a role breaks a rule?
 
-It gets a strike. The first strike means the work is redone. The second means
+It gets a strike. This exists to help you verify the output, because AI can be
+lazy, miss points or make things up. The first strike means the work is redone. The second means
 everything that role did is checked again and you are told before it
 continues. The third retires the role for the rest of the task, and you
 decide how to continue.
 
 After every strike, the role must open its next response by acknowledging the
-mistake. You see every strike in the Penalty Log.
+mistake. You see every strike in the Penalty Log, and
+every answer lists what to double-check yourself.
 
 Saying "I don't have this data" is never a strike. Inventing the data is.
 

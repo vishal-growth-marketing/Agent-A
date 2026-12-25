@@ -12,7 +12,7 @@ Agent-A is an open-source framework that transforms AI from a general-purpose as
 
 Instead of relying on one massive prompt, Agent-A breaks marketing into specialized roles, structured workflows, and human-governed decision-making to produce consistent, transparent, and repeatable marketing outcomes.
 
-**And when a role breaks a rule, it gets a penalty.** Invent a fact, skip a step or fake a check, and the work is stopped, redone and shown to you. It must admit the mistake in its next response. Three strikes and it's retired from the task. [See the penalty system](#the-penalty-system).
+**AI can be lazy. It misses points, fakes checks and gives answers with nothing behind them.** Agent-A's penalty system helps you catch that. A role caught doing it must admit the mistake and redo the work, and three strikes retire it from the task. Every answer also tells you what to double-check yourself. [See the penalty system](#the-penalty-system).
 
 **13 Specialist Skills • 5 Orchestrators • Shared Governance • Three-Strike Penalty System**
 
@@ -271,14 +271,19 @@ Governance ensures every workflow remains transparent, consistent, and repeatabl
 
 # The Penalty System
 
-AI can sound certain when it's guessing. In Agent-A, that has a cost.
+Anyone who works with AI has seen it: it gets lazy, misses points you asked
+for, says it checked when it didn't, or gives an answer with nothing behind
+it. And it sounds just as confident every time.
+
+**The penalty system exists to help you verify the output, not to punish a machine.** It makes the roles check each other, puts every caught mistake in front of you, and points you to what still needs a human check.
 
 **A role earns a strike when it:**
 
-- presents a guess, number or source as fact
-- skips a required input or check without saying so
-- claims something is done or verified when it isn't
-- passes on a problem it knows about without naming it
+- **misses a point:** leaves out part of what you asked for, or does it thinly, without saying so
+- **skips a step:** passes over a required input or check without saying so
+- **fakes a check:** says something is done or verified when it isn't
+- **isn't grounded:** presents a guess, number or source as fact
+- **hides a problem:** knows about an issue and doesn't name it
 
 | Strike | What happens |
 |---|---|
@@ -292,11 +297,15 @@ AI can sound certain when it's guessing. In Agent-A, that has a cost.
 
 > Strike 1 · SEO Strategist · invented fact · "I gave a search volume with no source." · Removed, and search demand is now marked Pending.
 
-**Honesty is never punished.** A role that says "I don't have this data" gets no strike. That is the behaviour the system is built to reward.
+**Honesty never earns a strike.** A role that says "I don't have this data" is doing its job.
+
+**You always get a Double-Check list.** Every answer ends with up to three things worth verifying yourself, and where to check them:
+
+> Double-check · The "41 paying clinics" figure came from your brief · Confirm it in your billing system before you publish it.
 
 Strikes count per role, within one task, and a new task starts clean. Only you can bring a retired role back, and it returns on its last chance. Several mistakes found in one review count as one strike, and all of them are listed. The same rule applies to every role, Team Leader included. The full rule is [Rule 3 of the Constitution](governance/constitution.md).
 
-These are instructions the AI follows, not a guarantee that every mistake is caught, so your final check still matters. Tests that plant mistakes on purpose are in the [January build plan](docs/build-plan.md).
+These are instructions the AI follows, so it won't catch every mistake. No strikes doesn't mean no errors. The final check is always yours. Tests that plant mistakes on purpose are in the [January build plan](docs/build-plan.md).
 
 ---
 

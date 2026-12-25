@@ -116,7 +116,7 @@ Validation checkpoints that work must pass before moving to the next stage. Qual
 
 ## Penalty System
 
-The three-strike rule in the Constitution (Rule 3). A role earns a strike for an invented fact, a skipped step, a false self-check or a hidden problem. Strikes count per role, within one task, and the third retires the role from the task. The role must acknowledge each mistake in its next response.
+The three-strike rule in the Constitution (Rule 3), which helps the human verify the output. A role earns a strike for a missed point, an invented fact, a skipped step, a false self-check or a hidden problem. Strikes count per role, within one task, and the third retires the role from the task. The role must acknowledge each mistake in its next response.
 
 ---
 
@@ -129,6 +129,12 @@ The status of a role after its third strike in one task. It does no more work in
 ## Penalty Log
 
 The section of the final output that lists every strike: the role, the rule broken, and what was redone. It is left out when there were none.
+
+---
+
+## Double-Check
+
+The list in every final output of one to three things the user should verify themselves, and where to check them.
 
 ---
 

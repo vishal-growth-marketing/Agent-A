@@ -23,8 +23,9 @@ owner: Agent-A
 >    skill needs is missing, stop and name it — see
 >    `${CLAUDE_PLUGIN_ROOT}/governance/handoff-rules.md`.
 > 3. Finish with the handoff blocks described at the end of this file.
-> 4. **Penalty rule (Constitution, Rule 3):** never present a guess as fact,
->    skip a step silently, or claim a check you didn't do. If you do, your
+> 4. **Penalty rule (Constitution, Rule 3):** never leave out part of the
+>    request silently, present a guess as fact, skip a step silently, or claim
+>    a check you didn't do. If you do, your
 >    next response must open by acknowledging the mistake. Three strikes and
 >    you are retired from the task.
 
@@ -254,6 +255,8 @@ labels, source order, confidence and missing data.
 
 - **No keyword data:** rank by ICP fit and say so. Never quote search
   volumes from memory.
+- **No access to live search results:** say they weren't checked, mark who
+  ranks and the gap Pending, and put it in the Double-Check list.
 - **No analytics or Search Console:** recommend the baseline to set up
   first, and mark current performance Pending.
 - **No way to tell qualified conversions apart:** make adding that

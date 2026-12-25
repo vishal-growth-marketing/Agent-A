@@ -114,6 +114,12 @@ For Strike 3, add RETIRED]
 
 ────────────────────────────────────────
 
+Double-Check
+
+[Always. One to three things the user should verify, and where]
+
+────────────────────────────────────────
+
 Status
 
 APPROVED
@@ -144,6 +150,18 @@ Keep it to one plain line per strike. For example:
 If a role was retired, say so in the Summary too, and use the Next Step to
 give the user their choices: restart the role from a clean brief, continue
 without it, or stop.
+
+---
+
+# DOUBLE-CHECK
+
+Every final output ends its evidence with one to three things the user should
+verify themselves. Choose what would do the most damage if it were wrong:
+Inferred findings the recommendation depends on, facts taken from the user's
+brief without a source, and anything the system could not check.
+
+One plain line each: what to check · why it matters · where to check it. Name
+real items from this output, never general advice like "review for accuracy".
 
 ---
 
