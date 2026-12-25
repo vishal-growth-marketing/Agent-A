@@ -6,7 +6,11 @@
 
 ## Human-Governed AI Marketing Operating System
 
-**Think Like a Team. Execute Like a System.**
+**The AI marketing team that shows you its mistakes.**
+
+For GTM, SEO and digital marketing professionals who have to stand behind the work.
+
+*Think Like a Team. Execute Like a System.*
 
 Agent-A is an open-source framework that transforms AI from a general-purpose assistant into a coordinated B2B marketing organization through specialist Skills, Orchestrators, and shared Governance.
 
@@ -141,17 +145,20 @@ You have a complete marketing operating system.
 
 # Who Is Agent-A For?
 
-Agent-A is designed for:
+Agent-A is for **B2B marketing professionals who already use AI for real work**
+and have to stand behind the result:
 
-- B2B Marketing Leaders
-- Startup Founders
-- SaaS Companies
-- Digital Agencies
-- Product Marketers
-- Growth Teams
-- Solo Marketers using AI
+| You work in | Start with |
+|---|---|
+| **GTM** | Choosing who to target, how to position, and which plays to test first |
+| **SEO** | Deciding which topics and pages to prioritise, and what to stop |
+| **Digital marketing** | Deciding which channels to scale, keep testing or stop |
 
-Whether you're building a marketing strategy from scratch or improving an existing one, Agent-A provides a structured execution framework instead of isolated prompts.
+You know your field well enough to spot a wrong answer. Agent-A makes that
+faster: it shows its evidence, its mistakes and what to double-check.
+
+Consultants, agencies and founders can use it too, but it's built for people
+who can judge the output.
 
 ---
 
