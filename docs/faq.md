@@ -8,6 +8,13 @@ It organizes AI into specialist marketing roles coordinated through shared gover
 
 ---
 
+## Is Agent-A connected to Ahrefs?
+
+No. Agent-A is an independent open-source project. It is not connected to
+Ahrefs or to its AI marketing agent, which was also called "Agent A".
+
+---
+
 ## Why was Agent-A created?
 
 Most AI workflows rely on a single prompt or a general-purpose assistant to perform every marketing task.

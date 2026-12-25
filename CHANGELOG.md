@@ -12,7 +12,9 @@ The format is inspired by [Keep a Changelog](https://keepachangelog.com/) and fo
 
 - Agent-A is now aimed at marketing professionals in GTM, SEO and digital
   marketing. README and FAQ updated.
-- Build plan: five pilot users start on 18 January instead of February.
+- Build plan: five pilot users start on 18 January instead of February. Settled
+  decisions and key dates added.
+- FAQ: Agent-A is not connected to Ahrefs.
 
 ---
 

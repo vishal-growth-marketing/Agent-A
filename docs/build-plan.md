@@ -8,10 +8,30 @@ with no release is fine. A week with no update is not.
 
 ---
 
-## Who we build for
+## Decisions
 
-B2B marketing professionals in GTM, SEO and digital marketing who already use
-Claude for real work.
+Settled on 25 December 2026. Change one only when real users give a reason to.
+
+| Decision | Choice |
+|---|---|
+| Who it's for | B2B marketing professionals in GTM, SEO and digital marketing who already use AI for real work |
+| What it offers | Marketing work you can check |
+| Model | Free and open source |
+| Where it runs | Claude first. ZIP download for other AI tools |
+| Name | Agent-A |
+| Focus | The skills and the flow. No new skills, dashboard or web app until the pilots finish |
+
+## Key dates
+
+| Date | What happens |
+|---|---|
+| Mon 4 Jan | Start the tests |
+| Mon 11 Jan | Five pilot users invited |
+| Mon 18 Jan | Pilots start |
+| Fri 29 Jan | January check: did the tests pass, and have all five started? |
+| Mon 1 Feb | Ask each pilot user what it missed |
+| Fri 26 Feb | Main decision: did at least three of five come back? |
+| Fri 26 Mar | Plan April from what users said |
 
 ## January 2027: tests, then first users
 
