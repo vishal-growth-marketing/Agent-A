@@ -1,5 +1,5 @@
 ![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)
-![Version](https://img.shields.io/badge/version-v1.3.0-success.svg)
+![Version](https://img.shields.io/badge/version-v1.3.1-success.svg)
 ![Markdown](https://img.shields.io/badge/markdown-100%25-black.svg)
 
 # Agent-A
@@ -420,7 +420,7 @@ the work needs them, so a simple request doesn't go through five gates.
 
 # Current Version
 
-**v1.3.0**
+**v1.3.1**
 
 - ✅ 13 specialist skills, each with a method: inputs, data sources, steps, what to do when data is missing, output template
 - ✅ From marketing to pipeline: Demand Generation, Sales Enablement, Pipeline Measurement

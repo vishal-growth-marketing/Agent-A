@@ -6,7 +6,9 @@ The format is inspired by [Keep a Changelog](https://keepachangelog.com/) and fo
 
 ---
 
-## [Unreleased]
+## [1.3.1] - 2026-12-25
+
+Easier to install, and a public build plan. No changes to the skills.
 
 ### Added
 
