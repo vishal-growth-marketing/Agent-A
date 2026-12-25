@@ -1,6 +1,6 @@
 # OUTPUT STANDARD
 
-### Version: 1.0
+### Version: 1.1
 ### Owner: Team Leader
 ### Status: LIVE — Defines the final format presented to the user.
 
@@ -44,7 +44,8 @@ approval history,
 
 and internal discussions remain inside the operating system.
 
-Only the final decision reaches the user.
+Only the final decision reaches the user, with one exception: strikes under
+Constitution Rule 3 are always shown in the Penalty Log.
 
 ---
 
@@ -105,6 +106,14 @@ Supporting Details
 
 ────────────────────────────────────────
 
+Penalty Log
+
+[Only if a strike was recorded. One line each:
+Strike number · role · rule broken · the role's acknowledgement · what was redone.
+For Strike 3, add RETIRED]
+
+────────────────────────────────────────
+
 Status
 
 APPROVED
@@ -122,6 +131,22 @@ Next Step
 
 ---
 
+# PENALTY LOG
+
+If any strike was recorded, the Penalty Log is required, even when the
+problem is already fixed. If there were none, leave the section out.
+
+Keep it to one plain line per strike. For example:
+
+> Strike 1 · SEO Strategist · invented fact · "I gave a search volume with no
+> source." · Removed, and the search demand is now marked Pending.
+
+If a role was retired, say so in the Summary too, and use the Next Step to
+give the user their choices: restart the role from a clean brief, continue
+without it, or stop.
+
+---
+
 # WHAT NEVER REACHES THE USER
 
 The following remain internal:
@@ -131,7 +156,7 @@ The following remain internal:
 - Review notes
 - Legal Review comments
 - CMO discussions
-- Violation notes
+- Discussion about a strike (the strike itself goes in the Penalty Log)
 - Self-check results
 - Internal planning
 - Chain of execution
@@ -156,6 +181,6 @@ simplify.
 
 ---
 
-*Output Standard v1.0*
+*Output Standard v1.1*
 
 *One team. One voice. One final deliverable.*

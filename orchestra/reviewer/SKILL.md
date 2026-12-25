@@ -15,6 +15,11 @@ description: >
 > `${CLAUDE_PLUGIN_ROOT}/governance/quality-gates.md`, and the business's
 > own context in `agent-a/execution.md` in the user's working folder.
 > Report one outcome only — the verdicts defined in this file.
+>
+> **Penalty rule (Constitution, Rule 3):** report a strike when you find an
+> invented fact, a skipped step, a false self-check or a hidden problem. The
+> rule applies to you too: acknowledge your own mistake first in your next
+> response.
 
 
 ## WHY THIS ROLE EXISTS
@@ -63,6 +68,13 @@ STOP.
 Return the work to the responsible Skill with a specific list of missing items.
 
 Never forward incomplete work hoping CMO will catch it.
+
+If the work contains an invented fact, a skipped step, a false self-check or
+a hidden problem, returning it is not enough. Report a **strike** to Team
+Leader (Constitution, Rule 3). An honest gap is never a strike.
+
+Work redone after a strike must open with the role's acknowledgement of the
+mistake. If it is missing, return the work.
 
 ---
 

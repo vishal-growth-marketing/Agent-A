@@ -14,13 +14,15 @@ Goal: show that Agent-A behaves the way its methods say.
 
 | Week of | Build |
 |---|---|
-| 4 Jan | Test cases for Team Leader and Reviewer |
+| 4 Jan | Test cases for Team Leader and Reviewer, including the penalty system with planted mistakes |
 | 11 Jan | Test cases for Legal Review and CMO |
 | 18 Jan | Test cases for ICP Research and Product Positioning |
 | 25 Jan | Fix what failed |
 
 **Done when:** in the test cases, Agent-A stops when a required input is
-missing, doesn't invent data, and its gates catch the planted problems.
+missing, doesn't invent data, and its gates catch the planted problems. Each
+planted violation earns a strike and appears in the Penalty Log, and honest
+gaps earn none. A third strike retires the role.
 
 ## February 2027: real users
 

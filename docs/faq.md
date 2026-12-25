@@ -121,6 +121,20 @@ Governance creates consistency across the entire workflow.
 
 ---
 
+## What happens when a role breaks a rule?
+
+It gets a strike. The first strike means the work is redone. The second means
+everything that role did is checked again and you are told before it
+continues. The third retires the role for the rest of the task, and you
+decide how to continue.
+
+After every strike, the role must open its next response by acknowledging the
+mistake. You see every strike in the Penalty Log.
+
+Saying "I don't have this data" is never a strike. Inventing the data is.
+
+---
+
 ## Can I use only one Skill?
 
 Yes.

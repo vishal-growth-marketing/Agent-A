@@ -70,6 +70,8 @@ for d in role_dirs:
         continue
     if fm.get("name") != d.name:
         err(f"{rel}: name '{fm.get('name')}' does not match folder '{d.name}'")
+    if "constitution, rule 3" not in skill.read_text().lower() and d.name != "team-leader":
+        err(f"{rel}: must state the penalty rule (Constitution, Rule 3)")
     desc = fm.get("description", "")
     if not desc:
         err(f"{rel}: missing description")

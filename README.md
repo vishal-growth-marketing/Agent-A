@@ -1,5 +1,5 @@
 ![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)
-![Version](https://img.shields.io/badge/version-v1.3.1-success.svg)
+![Version](https://img.shields.io/badge/version-v1.4.0-success.svg)
 ![Markdown](https://img.shields.io/badge/markdown-100%25-black.svg)
 
 # Agent-A
@@ -12,7 +12,9 @@ Agent-A is an open-source framework that transforms AI from a general-purpose as
 
 Instead of relying on one massive prompt, Agent-A breaks marketing into specialized roles, structured workflows, and human-governed decision-making to produce consistent, transparent, and repeatable marketing outcomes.
 
-**13 Specialist Skills • 5 Orchestrators • Shared Governance**
+**And when a role breaks a rule, it gets a penalty.** Invent a fact, skip a step or fake a check, and the work is stopped, redone and shown to you. It must admit the mistake in its next response. Three strikes and it's retired from the task. [See the penalty system](#the-penalty-system).
+
+**13 Specialist Skills • 5 Orchestrators • Shared Governance • Three-Strike Penalty System**
 
 ⭐ If Agent-A helps you, please consider giving the repository a star.
 
@@ -85,6 +87,7 @@ load on their own, so name the skill you want.
 - [Specialist Skills](#specialist-skills)
 - [Orchestrators](#orchestrators)
 - [Governance](#governance)
+- [The Penalty System](#the-penalty-system)
 - [Works With](#works-with)
 - [Quick Start](#quick-start)
 - [How Agent-A Works](#how-agent-a-works)
@@ -255,7 +258,7 @@ These coordinate work instead of producing marketing deliverables.
 
 Every specialist follows the same operating principles.
 
-- Constitution
+- Constitution, including the [penalty system](#the-penalty-system)
 - Execution Rules
 - Quality Gates
 - Handoff Rules
@@ -263,6 +266,37 @@ Every specialist follows the same operating principles.
 - Output Standards
 
 Governance ensures every workflow remains transparent, consistent, and repeatable.
+
+---
+
+# The Penalty System
+
+AI can sound certain when it's guessing. In Agent-A, that has a cost.
+
+**A role earns a strike when it:**
+
+- presents a guess, number or source as fact
+- skips a required input or check without saying so
+- claims something is done or verified when it isn't
+- passes on a problem it knows about without naming it
+
+| Strike | What happens |
+|---|---|
+| **1** | The work is stopped and redone from the mistake |
+| **2** | Everything that role did is checked again, and you're told before it continues |
+| **3** | The role is **retired** for the rest of the task, and you decide how to continue |
+
+**Acknowledging the mistake is compulsory.** After a strike, the role's next response must open by saying what it got wrong, which rule it broke and what it changed. No acknowledgement, no progress.
+
+**You see every strike, including the first,** in a Penalty Log at the end of the answer:
+
+> Strike 1 · SEO Strategist · invented fact · "I gave a search volume with no source." · Removed, and search demand is now marked Pending.
+
+**Honesty is never punished.** A role that says "I don't have this data" gets no strike. That is the behaviour the system is built to reward.
+
+Strikes count per role, within one task, and a new task starts clean. Only you can bring a retired role back, and it returns on its last chance. Several mistakes found in one review count as one strike, and all of them are listed. The same rule applies to every role, Team Leader included. The full rule is [Rule 3 of the Constitution](governance/constitution.md).
+
+These are instructions the AI follows, not a guarantee that every mistake is caught, so your final check still matters. Tests that plant mistakes on purpose are in the [January build plan](docs/build-plan.md).
 
 ---
 
@@ -420,7 +454,7 @@ the work needs them, so a simple request doesn't go through five gates.
 
 # Current Version
 
-**v1.3.1**
+**v1.4.0**
 
 - ✅ 13 specialist skills, each with a method: inputs, data sources, steps, what to do when data is missing, output template
 - ✅ From marketing to pipeline: Demand Generation, Sales Enablement, Pipeline Measurement
