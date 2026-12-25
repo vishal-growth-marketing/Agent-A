@@ -20,6 +20,14 @@ Instead of relying on one massive prompt, Agent-A breaks marketing into speciali
 
 **13 Specialist Skills • 5 Orchestrators • Shared Governance • Three-Strike Penalty System**
 
+> ### 🚀 Pilot users wanted
+>
+> Do you work in **GTM, SEO or digital marketing** and already use Claude?
+> Try Agent-A on one real job and tell us honestly what it missed. Pilots
+> start on **18 January 2027**, with five places.
+>
+> **[DM Vishal Solanki on LinkedIn](https://www.linkedin.com/in/vishal-solanki/)** and say which field you work in.
+
 ⭐ If Agent-A helps you, please consider giving the repository a star.
 
 ---
@@ -101,7 +109,7 @@ load on their own, so name the skill you want.
 - [Contributing](#contributing)
 - [Vision](#vision)
 - [About](#about)
-- [License](#license)
+- [License and Name](#license-and-name)
 - [Community](#community)
 ---
 
@@ -525,6 +533,11 @@ Teams can collaborate using the same framework or adapt it to their own marketin
 
 ---
 
+**More questions?** Client work, privacy, ownership, the name and joining the
+pilot are covered in the [full FAQ](docs/faq.md).
+
+---
+
 # Roadmap
 
 ## Phase 1 ✅
@@ -601,9 +614,17 @@ Rather than teaching AI with isolated prompts, Agent-A provides a structured ope
 
 ---
 
-# License
+# License and Name
 
-MIT License
+**Code and content:** free to use, change and share, including for paid client
+work, under the [MIT License](LICENSE). Keep the copyright notice with any
+copy.
+
+**Name:** you may say your work is "built with Agent-A". Please give a modified
+version its own name, and don't suggest it is the official project.
+
+Agent-A is independent. Other company and product names belong to their owners
+and are mentioned only to describe or compare.
 
 ---
 
