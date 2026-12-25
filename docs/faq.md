@@ -312,11 +312,10 @@ Consultants, agencies and founders can use it too.
 
 ## Is Agent-A production-ready?
 
-Yes.
-
-Version 1.0 provides a stable foundation with documented architecture, workflows, governance, specialist Skills, and orchestrators.
-
-Future releases will expand capabilities while maintaining backward compatibility where practical.
+It is ready to use on real work with a human checking the output. It is still
+early: the structure is checked automatically, but how the skills behave has
+only been tested by hand on small, made-up cases. Wider tests and pilot users
+come next, in the [build plan](build-plan.md).
 
 ---
 
