@@ -6,6 +6,16 @@ The format is inspired by [Keep a Changelog](https://keepachangelog.com/) and fo
 
 ---
 
+## [Unreleased]
+
+### Changed
+
+- Agent-A is now aimed at marketing professionals in GTM, SEO and digital
+  marketing. README and FAQ updated.
+- Build plan: five pilot users start on 18 January instead of February.
+
+---
+
 ## [1.4.0] - 2026-12-25
 
 The penalty system: helps you catch AI that is lazy, misses points, fakes
