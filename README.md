@@ -1,5 +1,5 @@
 ![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)
-![Version](https://img.shields.io/badge/version-v1.4.0-success.svg)
+![Version](https://img.shields.io/badge/version-v1.4.1-success.svg)
 ![Markdown](https://img.shields.io/badge/markdown-100%25-black.svg)
 
 # Agent-A
@@ -78,6 +78,15 @@ On versions older than 2.1.275, run two commands instead:
 
 Claude is the recommended way to run Agent-A. In other tools, skills don't
 load on their own, so name the skill you want.
+
+### What the plugin runs and sends
+
+Agent-A is text instructions only. It has no server, tracking, hooks or
+connectors of its own, and sends no data anywhere. Claude may use web search or
+tools **you** have connected when a skill needs evidence. With your approval it
+saves your business context in an `agent-a/` folder on your side. The one script
+in the repository, `scripts/validate_repo.py`, is for contributors and never
+runs when you use the plugin.
 
 ### Updating
 
@@ -478,7 +487,7 @@ the work needs them, so a simple request doesn't go through five gates.
 
 # Current Version
 
-**v1.4.0**
+**v1.4.1**
 
 - ✅ 13 specialist skills, each with a method: inputs, data sources, steps, what to do when data is missing, output template
 - ✅ From marketing to pipeline: Demand Generation, Sales Enablement, Pipeline Measurement

@@ -6,10 +6,18 @@ The format is inspired by [Keep a Changelog](https://keepachangelog.com/) and fo
 
 ---
 
-## [Unreleased]
+## [1.4.1] - 2026-12-29
+
+Ready for the Claude plugin directory. No changes to the skills.
+
+### Added
+
+- Plugin icon, and a README section on what the plugin runs and sends.
 
 ### Changed
 
+- Plugin description rewritten for GTM, SEO and digital marketing
+  professionals.
 - Agent-A is now aimed at marketing professionals in GTM, SEO and digital
   marketing. README and FAQ updated.
 - Build plan: five pilot users start on 18 January instead of February. Settled
