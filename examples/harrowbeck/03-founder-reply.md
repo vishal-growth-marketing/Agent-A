@@ -1,0 +1,2 @@
+# Founder's reply
+"Go ahead without the guarantee, Thornmere or the £40,000. Research first. No, Thornmere's board hasn't agreed yet. If the research says a small test is worth it, target care home groups with 10 or more homes and write the short article and the landing page copy for that test in the same go. The article goes on our blog, the page is linked from it, and I put both live myself after your checks. £79 is right, VAT is extra."

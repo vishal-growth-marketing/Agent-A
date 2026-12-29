@@ -128,7 +128,9 @@ A founder asks Agent-A to **"double organic traffic"**. Agent-A checks the
 business's own data first, finds the traffic mostly brings customers who
 churn in four months, and comes back with a different goal.
 
-→ [Worked example: Tallyroute](examples/tallyroute/) (fictional company, two-minute read)
+→ [Worked example: Tallyroute](examples/tallyroute/) (SEO: the request was the wrong goal)
+
+→ [Worked example: Harrowbeck](examples/harrowbeck/) (research, content, landing page and legal, plus a test with planted mistakes)
 
 ---
 
@@ -475,6 +477,7 @@ the work needs them, so a simple request doesn't go through five gates.
 ├── scripts/validate_repo.py   # structure checks run in CI
 ├── docs/
 ├── examples/tallyroute/       # worked example, brief to CMO verdict
+├── examples/harrowbeck/       # research, content, legal and release, plus a gate test
 ├── CONTRIBUTING.md
 ├── CHANGELOG.md
 ├── CODE_OF_CONDUCT.md

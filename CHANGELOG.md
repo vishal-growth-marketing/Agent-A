@@ -6,6 +6,14 @@ The format is inspired by [Keep a Changelog](https://keepachangelog.com/) and fo
 
 ---
 
+## [Unreleased]
+
+### Added
+
+- Worked example in `examples/harrowbeck/`: market research, an article, a
+  landing page, Legal Review and Release Manager working on one request, plus
+  a gate test with planted mistakes.
+
 ## [1.4.1] - 2026-12-29
 
 Ready for the Claude plugin directory. No changes to the skills.
